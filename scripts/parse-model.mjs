@@ -1,9 +1,10 @@
-// Uso: node scripts/parse-model.mjs source/modelo-1.md src/data/models/modelo-1.json 1
+// Uso: node scripts/parse-model.mjs source/modelo-1.md src/data/models/modelo-1.json 1 modelo-1-v2
+// El id (4º argumento) cambia cuando se reescribe un modelo ya publicado, para no recalificar intentos viejos.
 import fs from 'node:fs';
 
-const [, , input, output, modelNumber = '1'] = process.argv;
+const [, , input, output, modelNumber = '1', modelId] = process.argv;
 if (!input || !output) {
-  console.error('Uso: node scripts/parse-model.mjs <fuente.md> <salida.json> [numeroModelo]');
+  console.error('Uso: node scripts/parse-model.mjs <fuente.md> <salida.json> [numeroModelo] [id]');
   process.exit(1);
 }
 
@@ -110,7 +111,7 @@ const modules = [1, 2, 3].map((n) => ({
 }));
 
 const model = {
-  id: `modelo-${modelNumber}`,
+  id: modelId ?? `modelo-${modelNumber}`,
   number: Number(modelNumber),
   title: `Modelo ${modelNumber}`,
   modules,

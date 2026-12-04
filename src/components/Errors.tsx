@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { BANK, MODULE_TITLES } from '../data/models'
+import { BANK, MODULE_TITLES, modelLabel } from '../data/models'
 import { startReview } from '../lib/actions'
 import { downloadErrorsReport } from '../lib/export'
 import { moduleAccuracy, pendingErrors, questionStats } from '../lib/stats'
@@ -93,7 +93,7 @@ export function Errors() {
           <details key={s.qid} className="rcard rcard--wrong errcard">
             <summary>
               <span className="rcard__n">
-                Módulo {moduleId} · Modelo {modelId.replace('modelo-', '')} · fallada {s.failed}/{s.seen}
+                Módulo {moduleId} · {modelLabel(modelId)} · fallada {s.failed}/{s.seen}
               </span>
               <strong>{q.title}</strong>
             </summary>

@@ -1,5 +1,5 @@
 {
-  "id": "modelo-1",
+  "id": "modelo-1-v2",
   "number": 1,
   "title": "Modelo 1",
   "modules": [
@@ -11,15 +11,350 @@
         {
           "id": "M1-01",
           "type": "ab",
-          "title": "Tiempos operatorios y fases",
+          "title": "Ácido sin aviso",
+          "stem": "Un paciente con depresiones cóncavas en las cúspides de los molares niega acidez y regurgitación.",
           "statements": [
             {
               "key": "A",
-              "text": "Los tiempos operatorios son una secuencia fija e idéntica para toda restauración directa, independientemente del tipo, avance y localización de la lesión."
+              "text": "La falta de síntomas digestivos referidos no permite descartar un reflujo, porque puede cursar de forma silenciosa."
             },
             {
               "key": "B",
-              "text": "En la fase preoperatoria se exige periodonto sano o tratado y estable antes de restaurar."
+              "text": "Las concavidades en forma de copa son compatibles con un tejido reblandecido por ácido y desgastado luego por la función."
+            }
+          ],
+          "options": [
+            {
+              "key": "C",
+              "text": "Solo A es correcta"
+            },
+            {
+              "key": "D",
+              "text": "Solo B es correcta"
+            },
+            {
+              "key": "E",
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
+            }
+          ],
+          "answer": "E",
+          "explanation": "El reflujo silencioso es frecuente, de modo que la anamnesis negativa no lo excluye; el patrón en copa sugiere disolución ácida potenciada por la masticación.",
+          "pages": "186-190, 219-225"
+        },
+        {
+          "id": "M1-02",
+          "type": "mcq",
+          "title": "Qué aporta el arenado cervical",
+          "stem": "En una lesión cervical antigua, brillante y oscura, se indica microarenado antes de adherir. ¿Qué expectativa es correcta?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Restituir la permeabilidad de un diente joven, por lo que luego conviene un grabado prolongado de la dentina."
+            },
+            {
+              "key": "B",
+              "text": "Generar una unión química directa entre el óxido de aluminio y el composite, que vuelve prescindible el adhesivo."
+            },
+            {
+              "key": "C",
+              "text": "Retirar la capa contaminada e hipermineralizada y dar microrugosidad, sin reemplazar el protocolo adhesivo."
+            },
+            {
+              "key": "D",
+              "text": "Eliminar la necesidad de aislar, ya que la superficie arenada deja de contaminarse con fluido crevicular."
+            },
+            {
+              "key": "E",
+              "text": "Desinfectar la lesión hasta permitir restaurar sin controlar la causa que originó la pérdida de tejido."
+            }
+          ],
+          "answer": "C",
+          "explanation": "El arenado con partículas de óxido de aluminio mejora el sustrato esclerótico o contaminado (limpia y aumenta la rugosidad), pero la adhesión, el aislamiento y el control etiológico siguen siendo necesarios.",
+          "pages": "208-214, 267"
+        },
+        {
+          "id": "M1-03",
+          "type": "ab",
+          "title": "Qué se resuelve antes de aislar",
+          "stem": "Una paciente requiere un composite en la pieza 1.1 y todavía no se colocó anestesia ni dique.",
+          "statements": [
+            {
+              "key": "A",
+              "text": "Postergar la selección del color hasta después de aislar introduce un riesgo de error, por lo que corresponde resolverla entre las maniobras previas."
+            },
+            {
+              "key": "B",
+              "text": "Como la anestesia se aplica antes del dique, forma parte de la fase preoperatoria, junto con el análisis oclusal y la limpieza."
+            }
+          ],
+          "options": [
+            {
+              "key": "C",
+              "text": "Solo A es correcta"
+            },
+            {
+              "key": "D",
+              "text": "Solo B es correcta"
+            },
+            {
+              "key": "E",
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
+            }
+          ],
+          "answer": "C",
+          "explanation": "La toma de color es una maniobra previa. La anestesia y el aislamiento, en cambio, integran la preparación del campo, que ya pertenece a la fase operatoria.",
+          "pages": "24, 62, 75"
+        },
+        {
+          "id": "M1-04",
+          "type": "ab",
+          "title": "Lo que la etiología no decide sola",
+          "stem": "Dos piezas con pérdida de tejido: una por caries y otra por desgaste no cariogénico.",
+          "statements": [
+            {
+              "key": "A",
+              "text": "Una vez que la lesión se clasifica como microbiana, la conducta operatoria queda definida aun sin conocer el estado pulpar."
+            },
+            {
+              "key": "B",
+              "text": "En la lesión no microbiana puede omitirse el diagnóstico pulpar, porque sin bacterias el órgano dentino-pulpar no se compromete."
+            }
+          ],
+          "options": [
+            {
+              "key": "C",
+              "text": "Solo A es correcta"
+            },
+            {
+              "key": "D",
+              "text": "Solo B es correcta"
+            },
+            {
+              "key": "E",
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
+            }
+          ],
+          "answer": "F",
+          "explanation": "La etiología orienta, pero el diagnóstico pulpar es independiente y obligatorio en ambos casos: puede modificar toda la secuencia, por ejemplo si corresponde endodoncia.",
+          "pages": "8-9, 73"
+        },
+        {
+          "id": "M1-05",
+          "type": "ab",
+          "title": "Lo que determina la conversión",
+          "stem": "Se fotopolimeriza el primer incremento en el piso de una caja proximal profunda.",
+          "statements": [
+            {
+              "key": "A",
+              "text": "La distancia entre la guía de luz y el incremento, así como su orientación, pueden hacer que la energía efectiva sea menor que la prevista."
+            },
+            {
+              "key": "B",
+              "text": "Una conversión deficiente afecta a la pulpa además de a la resina, porque quedan monómeros residuales con potencial citotóxico."
+            }
+          ],
+          "options": [
+            {
+              "key": "C",
+              "text": "Solo A es correcta"
+            },
+            {
+              "key": "D",
+              "text": "Solo B es correcta"
+            },
+            {
+              "key": "E",
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
+            }
+          ],
+          "answer": "E",
+          "explanation": "La irradiancia y la longitud de onda efectivas condicionan la conversión; lo no polimerizado puede difundir en dentina profunda y generar daño pulpar, incluso silencioso.",
+          "pages": "143-144, 176-177"
+        },
+        {
+          "id": "M1-06",
+          "type": "mcq",
+          "title": "Dónde termina la exigencia",
+          "stem": "Molar vital con lesión profunda. Se siguen los puntos finales de sellado periférico y, a unos 5 mm medidos desde oclusal, la zona central aún conserva algo de dentina teñida. La periferia ya está limpia. ¿Qué corresponde?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Detener la remoción central en ese punto y conservar la periferia en tejido sano, que sostendrá el sellado."
+            },
+            {
+              "key": "B",
+              "text": "Continuar en el centro hasta eliminar toda tinción, porque el sellado depende sobre todo de la pared pulpar."
+            },
+            {
+              "key": "C",
+              "text": "Extender la remoción periférica hacia apical hasta igualar la profundidad alcanzada en la zona central."
+            },
+            {
+              "key": "D",
+              "text": "Dejar también tejido teñido en la periferia, para que la restauración quede apoyada sobre un sustrato parejo."
+            },
+            {
+              "key": "E",
+              "text": "Indicar endodoncia, porque cualquier tinción residual a esa profundidad implica inflamación irreversible."
+            }
+          ],
+          "answer": "A",
+          "explanation": "La periferia se deja en dentina sana, de alto potencial adhesivo, y esmalte; en profundidad se limita la remoción para no exponer la pulpa. Una tinción central residual dentro de una periferia sellada es aceptable.",
+          "pages": "42-43, 686"
+        },
+        {
+          "id": "M1-07",
+          "type": "mcq",
+          "title": "Leer una tinción en profundidad",
+          "stem": "Tras remover con criterio, un colorante detector todavía tiñe levemente la pared pulpar de una cavidad muy profunda, mientras la periferia no capta color. ¿Qué interpretación es la más prudente?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Descartar el detector, porque si la periferia no se tiñe el producto perdió capacidad de unirse al tejido."
+            },
+            {
+              "key": "B",
+              "text": "Tomarla como certeza de infección activa y continuar hasta que el colorante deje de fijarse por completo."
+            },
+            {
+              "key": "C",
+              "text": "Integrarla con la dureza y la cercanía pulpar: en esa zona la tinción sola no obliga a seguir cortando."
+            },
+            {
+              "key": "D",
+              "text": "Considerarla exposición pulpar inminente y reemplazar la restauración planificada por una endodoncia."
+            },
+            {
+              "key": "E",
+              "text": "Extender la remoción a la periferia, ya que el color central indica que los márgenes también están afectados."
+            }
+          ],
+          "answer": "C",
+          "explanation": "El detector es un coadyuvante, sobre todo para asegurar el sellado periférico. En la proximidad pulpar la decisión de continuar pondera el riesgo de exposición y no depende exclusivamente del color.",
+          "pages": "36, 43, 92"
+        },
+        {
+          "id": "M1-08",
+          "type": "mcq",
+          "title": "Cuánto material en el punto crítico",
+          "stem": "En una cavidad profunda se decide usar un silicato de calcio fotopolimerizable en la zona más cercana a la pulpa. ¿Qué forma de aplicación es coherente?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Puntual sobre el sector de mayor cercanía pulpar, dejando libre la dentina restante para la adhesión."
+            },
+            {
+              "key": "B",
+              "text": "Sobre el margen cavo periférico, que es donde la filtración de monómeros compromete antes a la pulpa."
+            },
+            {
+              "key": "C",
+              "text": "En una capa gruesa que reemplace la dentina perdida, de modo que el composite no requiera adhesión."
+            },
+            {
+              "key": "D",
+              "text": "En toda la superficie dentinaria hasta el esmalte, para que ningún túbulo quede en contacto con el adhesivo."
+            },
+            {
+              "key": "E",
+              "text": "Encima de la capa híbrida ya polimerizada, para que el calcio difunda sin tocar el colágeno expuesto."
+            }
+          ],
+          "answer": "A",
+          "explanation": "El material se coloca puntualmente donde sella túbulos próximos a la pulpa; cubrir de más resta dentina disponible para hibridizar, y la periferia necesita adherirse directamente.",
+          "pages": "181-182"
+        },
+        {
+          "id": "M1-09",
+          "type": "mcq",
+          "title": "Molestia después de restaurar",
+          "stem": "Una semana después de un composite oclusal, la paciente refiere sensibilidad al masticar. La radiografía no muestra alteraciones. ¿Cuál es el primer paso más razonable?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Retirar toda la restauración y colocar un ionómero, porque la sensibilidad siempre indica fallo de adhesión."
+            },
+            {
+              "key": "B",
+              "text": "Indicar endodoncia, porque el dolor a la masticación sin cambios radiográficos confirma necrosis pulpar."
+            },
+            {
+              "key": "C",
+              "text": "Repulir la superficie sin controlar contactos, dado que un composite se adapta solo en pocas semanas."
+            },
+            {
+              "key": "D",
+              "text": "Controlar la oclusión con papel o film articular, en cierre y excursiones, comparando con el registro previo."
+            },
+            {
+              "key": "E",
+              "text": "Esperar seis meses sin intervenir, porque un prematuro solo produce desgaste y nunca síntomas pulpares."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Un contacto prematuro puede comprimir el techo cameral y provocar sensibilidad y daño pulpar a distancia. Verificar y ajustar la oclusión es simple, conservador y previo a decisiones invasivas.",
+          "pages": "21-22, 149-150"
+        },
+        {
+          "id": "M1-10",
+          "type": "mcq",
+          "title": "Preparar sin exponer",
+          "stem": "Durante una preparación se alcanza dentina media sin exposición ni sangrado. ¿Qué enunciado expresa mejor la implicancia del complejo dentino-pulpar?",
+          "options": [
+            {
+              "key": "A",
+              "text": "La respuesta pulpar solo aparece cuando la fresa atraviesa la predentina y toca la capa de odontoblastos."
+            },
+            {
+              "key": "B",
+              "text": "Cortar dentina ya es actuar sobre un tejido vital conectado con la pulpa, que puede responder aun sin exposición."
+            },
+            {
+              "key": "C",
+              "text": "Mientras no haya sangrado, la dentina se comporta como un tejido inerte que aísla por completo a la pulpa."
+            },
+            {
+              "key": "D",
+              "text": "El complejo se activa únicamente ante estímulos bacterianos, y no responde frente al calor, la desecación o los químicos."
+            },
+            {
+              "key": "E",
+              "text": "La dentina media deriva del mismo tejido que el esmalte, por lo que su corte no genera respuesta biológica."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Dentina y pulpa son una unidad funcional de origen mesenquimático: los túbulos comunican ambos tejidos, de modo que cualquier agresión sobre la dentina (mecánica, térmica, química o bacteriana) repercute en la pulpa.",
+          "pages": "129-131"
+        },
+        {
+          "id": "M1-11",
+          "type": "ab",
+          "title": "El límite de un reblandecedor químico",
+          "stem": "Se utiliza un gel con papaína sobre una caries profunda.",
+          "statements": [
+            {
+              "key": "A",
+              "text": "Como la acción es autolimitante, tras la aplicación el tejido reblandecido se desprende solo y no requiere instrumentación alguna."
+            },
+            {
+              "key": "B",
+              "text": "La selectividad se relaciona con la ausencia de alfa-1 antitripsina en la dentina infectada, mientras que su presencia protege el tejido conservable."
             }
           ],
           "options": [
@@ -41,611 +376,297 @@
             }
           ],
           "answer": "D",
-          "explanation": "Las maniobras se adaptan a la lesión; periodonto estable es requisito."
-        },
-        {
-          "id": "M1-02",
-          "type": "ab",
-          "title": "Etiología vs. estado pulpar",
-          "statements": [
-            {
-              "key": "A",
-              "text": "Distinguir lesión microbiana/cariosa de no microbiana/no cariosa orienta la conducta (no invasiva, microinvasiva, mínimamente invasiva, etc.)."
-            },
-            {
-              "key": "B",
-              "text": "Ante necrosis o pulpitis que indique endodoncia, el algoritmo preoperatorio prioriza igual “restauro” directo sin otra consideración."
-            }
-          ],
-          "options": [
-            {
-              "key": "C",
-              "text": "Solo A es correcta"
-            },
-            {
-              "key": "D",
-              "text": "Solo B es correcta"
-            },
-            {
-              "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
-            }
-          ],
-          "answer": "C",
-          "explanation": "La etiología orienta; necrosis/pulpitis severa → endodoncia, no “restauro” automático."
-        },
-        {
-          "id": "M1-03",
-          "type": "ab",
-          "title": "Maniobras previas",
-          "statements": [
-            {
-              "key": "A",
-              "text": "Análisis de forma/tamaño/textura, análisis oclusal, limpieza de superficie y toma de color forman parte de las maniobras previas típicas."
-            },
-            {
-              "key": "B",
-              "text": "El análisis de contactos interoclusales con film articular pertenece solo a la fase operatoria (después de polimerizar) y nunca a la preoperatoria."
-            }
-          ],
-          "options": [
-            {
-              "key": "C",
-              "text": "Solo A es correcta"
-            },
-            {
-              "key": "D",
-              "text": "Solo B es correcta"
-            },
-            {
-              "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
-            }
-          ],
-          "answer": "C",
-          "explanation": "Maniobras previas son preoperatorias; el film también se usa antes (y al final)."
-        },
-        {
-          "id": "M1-04",
-          "type": "ab",
-          "title": "Acceso y remoción",
-          "statements": [
-            {
-              "key": "A",
-              "text": "El acceso debe ser lo menos invasivo posible, siempre que permita visualización y remoción del tejido alterado."
-            },
-            {
-              "key": "B",
-              "text": "La remoción de caries se realiza preferentemente a alta/superalta velocidad con fresas redondas, igual que el acceso."
-            }
-          ],
-          "options": [
-            {
-              "key": "C",
-              "text": "Solo A es correcta"
-            },
-            {
-              "key": "D",
-              "text": "Solo B es correcta"
-            },
-            {
-              "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
-            }
-          ],
-          "answer": "C",
-          "explanation": "Acceso mínimamente invasivo a alta velocidad; caries a media velocidad/excavadores."
-        },
-        {
-          "id": "M1-05",
-          "type": "ab",
-          "title": "Sellado periférico",
-          "statements": [
-            {
-              "key": "A",
-              "text": "El sellado periférico implica remoción total en la zona perimetral para obtener dentina de máximo potencial adhesivo."
-            },
-            {
-              "key": "B",
-              "text": "En caries profundas, la remoción completa tradicional del tejido cariado sigue siendo el enfoque de elección porque elimina todo riesgo biológico."
-            }
-          ],
-          "options": [
-            {
-              "key": "C",
-              "text": "Solo A es correcta"
-            },
-            {
-              "key": "D",
-              "text": "Solo B es correcta"
-            },
-            {
-              "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
-            }
-          ],
-          "answer": "C",
-          "explanation": "Sellado periférico sí; remoción total clásica profunda ya no es dogma."
-        },
-        {
-          "id": "M1-06",
-          "type": "ab",
-          "title": "Papaína / Bioline",
-          "statements": [
-            {
-              "key": "A",
-              "text": "La papaína actúa de modo autolimitante por la alfa-1 antitripsina y se orienta a dentina infectada / colágeno desorganizado."
-            },
-            {
-              "key": "B",
-              "text": "Tras ~2 minutos de aplicación, el tejido reblandecido se remueve con excavador o rotatorio sin presión excesiva."
-            }
-          ],
-          "options": [
-            {
-              "key": "C",
-              "text": "Solo A es correcta"
-            },
-            {
-              "key": "D",
-              "text": "Solo B es correcta"
-            },
-            {
-              "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
-            }
-          ],
-          "answer": "E",
-          "explanation": "Papaína autolimitante + remoción suave."
-        },
-        {
-          "id": "M1-07",
-          "type": "ab",
-          "title": "Complejo dentino-pulpar",
-          "statements": [
-            {
-              "key": "A",
-              "text": "Dentina y pulpa forman un único complejo (origen mesenquimático); lo que se hace sobre dentina repercute en pulpa."
-            },
-            {
-              "key": "B",
-              "text": "Entre esmalte y dentina existe unión química estable en el límite amelodentinario porque comparten el mismo origen embrionario."
-            }
-          ],
-          "options": [
-            {
-              "key": "C",
-              "text": "Solo A es correcta"
-            },
-            {
-              "key": "D",
-              "text": "Solo B es correcta"
-            },
-            {
-              "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
-            }
-          ],
-          "answer": "C",
-          "explanation": "Complejo dentino-pulpar sí; no hay unión química esmalte–dentina."
-        },
-        {
-          "id": "M1-08",
-          "type": "ab",
-          "title": "Permeabilidad",
-          "statements": [
-            {
-              "key": "A",
-              "text": "A mayor profundidad hay mayor diámetro tubular, mayor permeabilidad, menos dentina intertubular/colágeno y peor adhesión relativa."
-            },
-            {
-              "key": "B",
-              "text": "“Profundidad” y “cavidad pequeña” son sinónimos clínicos confiables de “poca permeabilidad”."
-            }
-          ],
-          "options": [
-            {
-              "key": "C",
-              "text": "Solo A es correcta"
-            },
-            {
-              "key": "D",
-              "text": "Solo B es correcta"
-            },
-            {
-              "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
-            }
-          ],
-          "answer": "C",
-          "explanation": "Gradiente profundidad–permeabilidad; tamaño/profundidad ≠ permeabilidad."
-        },
-        {
-          "id": "M1-09",
-          "type": "mcq",
-          "title": "Fase operatoria — orden conceptual",
-          "stem": "¿Cuál secuencia refleja mejor el esquema de la cátedra para una restauración directa?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Protocolo adhesivo → aislamiento → remoción → pulido → anestesia"
-            },
-            {
-              "key": "B",
-              "text": "Anestesia y aislamiento → preparación (acceso, remoción, terminación, antisepsia) → restauración estratificada → terminación/pulido → control oclusal/proximal"
-            },
-            {
-              "key": "C",
-              "text": "Remoción total hasta pulpa → amalgama → control oclusal"
-            },
-            {
-              "key": "D",
-              "text": "Solo toma de color y pulido"
-            },
-            {
-              "key": "E",
-              "text": "Matriz y cuña antes de anestesia"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Campo → prep → restauración → acabado → control."
-        },
-        {
-          "id": "M1-10",
-          "type": "mcq",
-          "title": "Material bioactivo",
-          "stem": "“Evaluar la necesidad de material bioactivo” se vincula principalmente con:",
-          "options": [
-            {
-              "key": "A",
-              "text": "El color del esmalte vestibular"
-            },
-            {
-              "key": "B",
-              "text": "La permeabilidad dentinaria y el riesgo hacia el complejo dentino-pulpar"
-            },
-            {
-              "key": "C",
-              "text": "La marca del adhesivo universal"
-            },
-            {
-              "key": "D",
-              "text": "Solo el costo del ionómero"
-            },
-            {
-              "key": "E",
-              "text": "La presencia de diastema"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Bioactivo ligado a permeabilidad/riesgo pulpar."
-        },
-        {
-          "id": "M1-11",
-          "type": "mcq",
-          "title": "Detector colorimétrico",
-          "stem": "En el enfoque de sellado periférico, el detector sirve sobre todo para:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Obligar a excavación total de toda dentina teñida"
-            },
-            {
-              "key": "B",
-              "text": "Guiar remoción en el perímetro hacia dentina de alto potencial adhesivo"
-            },
-            {
-              "key": "C",
-              "text": "Sustituir el diagnóstico radiográfico"
-            },
-            {
-              "key": "D",
-              "text": "Blanquear manchas intrínsecas"
-            },
-            {
-              "key": "E",
-              "text": "Activar MMPs a propósito"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Guía el perímetro de máximo potencial adhesivo."
+          "explanation": "La enzima actúa donde falta la antiproteasa. Aun así, el tejido reblandecido debe retirarse con excavador poco filoso o rotatorio, sin ejercer presión.",
+          "pages": "52-54"
         },
         {
           "id": "M1-12",
           "type": "mcq",
-          "title": "Calor y daño pulpar",
-          "stem": "¿Qué afirmación es más coherente con el material?",
+          "title": "El paso fuera de lugar",
+          "stem": "Una alumna planifica: anestesia, aislamiento, acceso, eliminación del tejido alterado, protocolo adhesivo, terminación del borde cavo, restauración estratificada, pulido y control oclusal. ¿Qué objeción es correcta?",
           "options": [
             {
               "key": "A",
-              "text": "Un aumento de ~5,5 °C puede asociarse a daño irreversible; refrigeración, filo y renovación de fresas/piedras importan (p. ej. tras ~5 prep. simples o ~3 tallados totales)"
+              "text": "El aislamiento debe colocarse recién antes de estratificar, porque durante la preparación interfiere la visión."
             },
             {
               "key": "B",
-              "text": "El calor de fricción es irrelevante si se usa adhesivo universal"
+              "text": "La terminación del borde cavo cierra la preparación y debe hacerse antes de iniciar el protocolo adhesivo."
             },
             {
               "key": "C",
-              "text": "Solo importa refrigerar al pulir, nunca al tallar"
+              "text": "La anestesia debe pasar después del acceso, para conservar la respuesta del paciente como guía de profundidad."
             },
             {
               "key": "D",
-              "text": "Las fresas desembozadas generan menos calor"
+              "text": "El protocolo adhesivo debe preceder a la eliminación del tejido, para sellar los túbulos antes de cortarlos."
             },
             {
               "key": "E",
-              "text": "Pastas de pulido siempre aumentan el daño térmico respecto del aire"
+              "text": "El control oclusal corresponde antes del pulido y no vuelve a revisarse una vez terminada la restauración."
             }
           ],
-          "answer": "A",
-          "explanation": "Umbral térmico ~5,5 °C + estado de instrumentos."
+          "answer": "B",
+          "explanation": "En la fase operatoria se prepara el campo, luego se realiza la preparación (acceso, eliminación y evaluación del material bioactivo, terminación del borde) y recién después la restauración, que comienza con el protocolo adhesivo.",
+          "pages": "24, 62"
         },
         {
           "id": "M1-13",
           "type": "mcq",
-          "title": "Caries de avance lento vs. rápido",
-          "stem": "Comparación correcta:",
+          "title": "Para qué sirve el registro previo",
+          "stem": "Antes de aislar, un alumno omite analizar la forma, el tamaño y la textura de un incisivo y su homólogo. ¿Qué etapa posterior queda más comprometida?",
           "options": [
             {
               "key": "A",
-              "text": "Avance lento: dentina clara, reblandecida, sin reparativa, alta permeabilidad"
+              "text": "El grabado ácido, porque el tiempo de acondicionamiento se calcula según el tamaño coronario."
             },
             {
               "key": "B",
-              "text": "Avance lento: dentina más oscura/resistente con reparativa y permeabilidad reducida; avance rápido: dentina clara/reblandecida, sin reparativa visible, alta permeabilidad y mayor riesgo pulpar"
+              "text": "La remoción de caries, porque la forma externa de la corona indica hasta qué profundidad exacta debe avanzarse."
             },
             {
               "key": "C",
-              "text": "No hay diferencias clínicas útiles"
+              "text": "El aislamiento absoluto, porque la elección del clamp se basa en la textura del esmalte."
             },
             {
               "key": "D",
-              "text": "Avance rápido siempre protege la pulpa por esclerosis"
+              "text": "La terminación, porque falta la referencia para reproducir la anatomía y la textura superficial de la pieza."
             },
             {
               "key": "E",
-              "text": "Solo el color del biofilm importa"
+              "text": "La anestesia, porque la dosis y la técnica dependen de la textura superficial de la corona."
             }
           ],
-          "answer": "B",
-          "explanation": "Contraste lento vs. rápido."
+          "answer": "D",
+          "explanation": "Las maniobras previas registran la situación de referencia (forma, tamaño, textura, oclusión, color) que después se busca restituir en la terminación y el pulido.",
+          "pages": "12, 75, 550"
         },
         {
           "id": "M1-14",
-          "type": "mcq",
-          "title": "Dentina esclerótica",
-          "stem": "Respecto de esclerosis y adhesión:",
-          "options": [
+          "type": "ab",
+          "title": "Enzimas que quedan en el propio diente",
+          "statements": [
             {
               "key": "A",
-              "text": "Reduce permeabilidad (puede proteger pulpa) pero, al hiper mineralizarse, empeora la hibridización; a menudo requiere estrategias adicionales (p. ej. arenado en LCNC)"
+              "text": "Las metaloproteinasas presentes en la dentina pueden activarse durante el procedimiento adhesivo y degradar colágeno que quedó sin proteger."
             },
             {
               "key": "B",
-              "text": "Ofrece colágeno ideal y nunca necesita arenado"
-            },
+              "text": "Si se aplica clorhexidina al 2 %, una infiltración incompleta de la red colágena deja de tener consecuencias sobre la interfaz."
+            }
+          ],
+          "options": [
             {
               "key": "C",
-              "text": "Aumenta siempre la permeabilidad"
+              "text": "Solo A es correcta"
             },
             {
               "key": "D",
-              "text": "Solo existe en molares inferiores"
+              "text": "Solo B es correcta"
             },
             {
               "key": "E",
-              "text": "Es sinónimo de dentina infectada"
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
             }
           ],
-          "answer": "A",
-          "explanation": "Esclerosis protege pero empeora hibridización."
+          "answer": "C",
+          "explanation": "Las enzimas endógenas degradan colágeno desprotegido y la clorhexidina retarda esa acción, pero no corrige una mala infiltración ni garantiza la estabilidad indefinida de la capa híbrida.",
+          "pages": "171-173, 424-431"
         },
         {
           "id": "M1-15",
           "type": "mcq",
-          "title": "Clorhexidina 2 %",
-          "stem": "Uso más alineado con el curso:",
+          "title": "Más ácido no es la solución",
+          "stem": "Sobre una dentina esclerótica brillante, un operador duplica el tiempo de ácido fosfórico para “abrir” el sustrato. ¿Por qué el razonamiento es insuficiente?",
           "options": [
             {
               "key": "A",
-              "text": "Antisepsia de cavidad y, tras grabado, retardo/inactivación de MMPs (p. ej. frotar ~20 s); no garantiza sellado eterno"
+              "text": "La esclerosis eleva la permeabilidad, y prolongar el ácido provocaría un flujo de fluido imposible de controlar."
             },
             {
               "key": "B",
-              "text": "Garantiza capa híbrida permanente en todos los adhesivos"
+              "text": "Los túbulos están obliterados y el tejido hipermineralizado resiste el ácido, sin asegurar una híbrida uniforme."
             },
             {
               "key": "C",
-              "text": "Solo se usa como enjuague del paciente en casa"
+              "text": "La dentina esclerótica carece de mineral, de modo que el ácido destruye de inmediato todo el colágeno expuesto."
             },
             {
               "key": "D",
-              "text": "Reemplaza al ácido fosfórico"
+              "text": "El fosfórico aumenta la oclusión tubular al precipitar nuevos cristales de whitlockita sobre la superficie."
             },
             {
               "key": "E",
-              "text": "Está contraindicada en toda preparación"
+              "text": "El problema es exclusivamente el color oscuro, que impide la fotopolimerización del adhesivo aplicado."
             }
           ],
-          "answer": "A",
-          "explanation": "CHX antisepsia/MMPs; no sellado eterno."
+          "answer": "B",
+          "explanation": "La esclerosis obstruye túbulos (incluso con cristales de whitlockita) y deja un sustrato altamente mineralizado que reduce la permeabilidad y complica la hibridización; suele requerirse tratamiento mecánico además del acondicionamiento.",
+          "pages": "164-166"
         },
         {
           "id": "M1-16",
           "type": "mcq",
-          "title": "Polimerización y protección pulpar",
-          "stem": "Más coherente:",
+          "title": "Vida útil de una piedra",
+          "stem": "Una piedra de diamante ya se utilizó en tres tallados periféricos totales y el siguiente turno requiere solo una cavidad simple. ¿Qué decisión se ajusta a la recomendación?",
           "options": [
             {
               "key": "A",
-              "text": "Capas >2 mm siempre, para menos calor acumulado"
+              "text": "Usarla, porque el límite de cinco preparaciones simples se cuenta aparte y esta piedra aún no hizo ninguna."
             },
             {
               "key": "B",
-              "text": "Espesores ≤2 mm, estratificación y potencia/longitud de onda adecuadas favorecen conversión y control térmico"
+              "text": "Reservarla para dentina profunda, donde su menor capacidad de corte ofrece más control y protege la pulpa."
             },
             {
               "key": "C",
-              "text": "El modo “extra potencia” siempre reduce monómero residual"
+              "text": "Mantenerla mientras no se observe fractura del vástago, que es el signo que indica su descarte."
             },
             {
               "key": "D",
-              "text": "No hay relación monómeros–pulpa"
+              "text": "Usarla sin refrigeración, ya que una piedra gastada corta menos y por lo tanto eleva poco la temperatura."
             },
             {
               "key": "E",
-              "text": "Solo importa el color del composite"
+              "text": "Reemplazarla, porque alcanzó el límite orientativo y al perder corte obliga a más presión y genera más calor."
             }
           ],
-          "answer": "B",
-          "explanation": "Capas ≤2 mm y control de fotopolimerización."
+          "answer": "E",
+          "explanation": "La orientación es reemplazar tras unas cinco preparaciones simples o tres tallados totales: la pérdida de filo aumenta la presión y el calor por fricción, y un alza de unos 5,5 °C puede dañar la pulpa.",
+          "pages": "134, 136"
         },
         {
           "id": "M1-17",
-          "type": "mcq",
-          "title": "Contactos prematuros",
-          "stem": "Un prematuro no corregido puede:",
-          "options": [
+          "type": "ab",
+          "title": "Misma profundidad, distinto riesgo",
+          "statements": [
             {
               "key": "A",
-              "text": "Ser irrelevante con adhesivo de 8ª generación"
+              "text": "La dentina próxima a la pulpa tiene túbulos más anchos pero tan escasos que su permeabilidad resulta menor que la superficial."
             },
             {
               "key": "B",
-              "text": "Comprimir techo pulpar y generar sensibilidad/daño a distancia; el control con film al final es fundamental"
-            },
+              "text": "Dos preparaciones de igual profundidad pueden implicar distinto riesgo según la edad y la historia previa de cada pieza."
+            }
+          ],
+          "options": [
             {
               "key": "C",
-              "text": "Mejorar la capa híbrida por carga temprana"
+              "text": "Solo A es correcta"
             },
             {
               "key": "D",
-              "text": "Sustituir el aislamiento absoluto"
+              "text": "Solo B es correcta"
             },
             {
               "key": "E",
-              "text": "Solo afectar el brillo del esmalte"
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
             }
           ],
-          "answer": "B",
-          "explanation": "Prematuridad → compresión pulpar/sensibilidad."
+          "answer": "D",
+          "explanation": "Las piezas jóvenes y sin restaurar son más permeables que las que formaron dentina reparativa o esclerótica. Cerca de la pulpa los túbulos son más numerosos y anchos: la permeabilidad aumenta.",
+          "pages": "158-161"
         },
         {
           "id": "M1-18",
           "type": "mcq",
-          "title": "LCNC — etiologías",
-          "stem": "¿Cuál es más exacta?",
+          "title": "Una cuña, varias causas",
+          "stem": "Premolar con lesión cervical en cuña. La persona consume agua con limón, usa pasta abrasiva en gran cantidad y tiene contactos excéntricos marcados. ¿Qué planteo es el más completo?",
           "options": [
             {
               "key": "A",
-              "text": "Abrasión, abfracción y erosión (y combinadas) son no cariosas frecuentes en tercio cervical; el cuadro es multifactorial. La abfracción se describe como cuña en LAC por fuerzas excéntricas y flexión cervical"
+              "text": "Atribuirla solo a erosión, porque el ácido es el único factor capaz de generar pérdida de tejido sin bacterias."
             },
             {
               "key": "B",
-              "text": "Toda LCNC es infecciosa"
+              "text": "Atribuirla solo a abfracción por su forma en cuña, ajustar la oclusión y descartar que la dieta o la higiene participen en el cuadro."
             },
             {
               "key": "C",
-              "text": "Abfracción = únicamente cepillado traumático"
+              "text": "Tratarla como caries cervical incipiente, porque una pérdida de tejido en esa zona requiere remover y sellar."
             },
             {
               "key": "D",
-              "text": "Erosión siempre es bacteriana"
+              "text": "Restaurar sin modificar hábitos, ya que un composite adherido neutraliza las tres causas en la zona cervical."
             },
             {
               "key": "E",
-              "text": "Solo existen en incisivos"
+              "text": "Considerar ácido, abrasión y carga actuando en conjunto, y controlar esos factores además de decidir si restaurar."
             }
           ],
-          "answer": "A",
-          "explanation": "Multifactorial + definición de abfracción."
+          "answer": "E",
+          "explanation": "Las lesiones cervicales no cariosas son habitualmente multifactoriales: la forma sugiere, pero no demuestra, una causa única. Restaurar sin controlar los factores favorece la progresión y el fracaso.",
+          "pages": "193-199, 203"
         },
         {
           "id": "M1-19",
           "type": "mcq",
-          "title": "Erosión y abrasión — matices clínicos",
+          "title": "Velocidad de avance y plan operatorio",
+          "stem": "Un joven presenta en 3.6 una lesión extensa de dentina clara y blanda, con pulpa vital. Se propone retirar todo el tejido hasta dentina dura en una sola cita. ¿Cuál es el principal reparo?",
           "options": [
             {
               "key": "A",
-              "text": "El cepillado traumático se relaciona más con abrasividad/cantidad de pasta que con el cepillo en sí; ácidos endógenos (RGE, bulimia) y exógenos (cítricos, gaseosas) generan erosión; en bulimia es típico el desgaste palatino/lingual"
+              "text": "En los jóvenes la permeabilidad dentinaria es muy baja, de modo que el adhesivo no logra infiltrar luego de una remoción completa."
             },
             {
               "key": "B",
-              "text": "Solo las gaseosas erosionan; los cítricos no"
+              "text": "La consistencia blanda revela dentina reparativa recién formada, que el excavador destruiría sin beneficio alguno."
             },
             {
               "key": "C",
-              "text": "En bulimia nunca hay afectación palatina"
+              "text": "La dentina clara indica un proceso detenido, por lo que cualquier remoción resulta innecesaria y debe solo controlarse."
             },
             {
               "key": "D",
-              "text": "La pasta dental es irrelevante en abrasión"
+              "text": "Sin dentina reparativa visible y con alta permeabilidad, esa remoción total aumenta la probabilidad de comprometer la pulpa."
             },
             {
               "key": "E",
-              "text": "Erosión y abfracción son histológicamente idénticas siempre"
+              "text": "El color claro dificulta usar composite, por lo que primero habría que esperar a que la dentina se pigmente."
             }
           ],
-          "answer": "A",
-          "explanation": "Pasta/cítricos/bulimia palatina."
+          "answer": "D",
+          "explanation": "El avance rápido cursa con dentina clara y reblandecida, sin reparativa visible, alta permeabilidad y alta probabilidad de compromiso pulpar si se busca la remoción total en un solo tiempo.",
+          "pages": "38-39, 163"
         },
         {
           "id": "M1-20",
           "type": "mcq",
-          "title": "Cervical — acceso, aislamiento y sustrato",
-          "stem": "En LCNC/clase V, lo más alineado es:",
+          "title": "Un instrumento para cada intención",
+          "stem": "En una caries proximal cavitada, ¿qué combinación respeta la finalidad del acceso y la de la eliminación del tejido?",
           "options": [
             {
               "key": "A",
-              "text": "En no infecciosas el acceso rotatorio “de apertura” no suele ser necesario; clamps cervicales (p. ej. 212), retractores, perforaciones en “8” y/o hilo/teflón ayudan si el límite es apical; con esclerótica: arenado → esmalte → adhesivo → flow → body → esmalte"
+              "text": "Acceso a media velocidad, ampliado por prevención; remoción con fresa redonda a superalta velocidad."
             },
             {
               "key": "B",
-              "text": "Siempre abrir con fresa a superalta aunque no haya caries"
+              "text": "Acceso y remoción con una única fresa redonda a superalta, para no cambiar de instrumento ni de sensación táctil."
             },
             {
               "key": "C",
-              "text": "Restaurar sin periodonto estable está indicado “para tapar sensibilidad”"
+              "text": "Acceso a alta velocidad, limitado a lograr visión; remoción con fresa redonda a media velocidad o excavador."
             },
             {
               "key": "D",
-              "text": "El Factor C en lesiones planas es siempre máximo"
+              "text": "Acceso a alta velocidad hasta márgenes en zonas de autolimpieza; remoción con la misma piedra cilíndrica."
             },
             {
               "key": "E",
-              "text": "Nunca se bisela esmalte en LCNC"
+              "text": "Acceso con excavador sobre esmalte sano; remoción con piedra de diamante a superalta sin presión."
             }
           ],
-          "answer": "A",
-          "explanation": "Acceso/aislamiento cervical + protocolo en esclerótica."
+          "answer": "C",
+          "explanation": "El acceso se hace a alta o superalta velocidad con la mínima invasión que permita ver; la eliminación del tejido alterado, a media velocidad con fresas redondas o con excavadores, que dan más control.",
+          "pages": "28-34"
         }
       ]
     },
@@ -656,51 +677,344 @@
       "questions": [
         {
           "id": "M2-01",
-          "type": "ab",
-          "title": "Bisel y alisado",
-          "statements": [
+          "type": "mcq",
+          "title": "Geometría de una lesión plana",
+          "stem": "Se comparan una lesión cervical en forma de plato poco profundo y una cavidad oclusal tipo caja. ¿Qué afirmación integra mejor geometría y sustrato en la cervical?",
+          "options": [
             {
               "key": "A",
-              "text": "El bisel en esmalte mejora estética (esfuma márgenes) y aumenta superficie disponible para adhesión."
+              "text": "Tiene factor C máximo, porque casi toda su superficie está adherida y no queda ninguna zona libre para contraerse."
             },
             {
               "key": "B",
-              "text": "Alisado (sin angulación) y biselado (con angulación) son equivalentes; la elección es solo cosmética y no cambia la geometría adhesiva."
-            }
-          ],
-          "options": [
+              "text": "Tiene factor C más favorable, pero su sustrato esclerótico y la flexión cervical igualmente desafían la retención."
+            },
             {
               "key": "C",
-              "text": "Solo A es correcta"
+              "text": "Tiene el mismo factor C que la caja, ya que ambas se restauran con composite fotopolimerizable en incrementos."
             },
             {
               "key": "D",
-              "text": "Solo B es correcta"
+              "text": "No puede analizarse con factor C, porque el concepto solo se aplica cuando existen márgenes totalmente en esmalte."
             },
             {
               "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
+              "text": "Tiene factor C bajo, y por ese motivo la retención está garantizada con independencia del estado de la dentina."
             }
           ],
-          "answer": "C",
-          "explanation": "El bisel cambia geometría y área adhesiva."
+          "answer": "B",
+          "explanation": "La forma plana deja mucha superficie libre en relación con la adherida. Sin embargo, el factor C no es el único problema: el sustrato hipermineralizado y las cargas que flexionan la zona cervical afectan la retención.",
+          "pages": "146-148, 208-214"
         },
         {
           "id": "M2-02",
           "type": "ab",
-          "title": "Clase III — acceso y matriz",
+          "title": "Ubicar la cuña",
           "statements": [
             {
               "key": "A",
-              "text": "Suele preferirse acceso palatino conservando vestibular cuando es posible."
+              "text": "La cuña se ubica por encima de la pared gingival, de modo que apriete la matriz justo a la altura de la preparación."
             },
             {
               "key": "B",
-              "text": "En matriz seccional/acetato, la orientación de la concavidad es irrelevante respecto de la cara de acceso o gingival."
+              "text": "Como la separación que produce la cuña se mantiene de manera permanente, no es necesario compensar el espesor de la matriz."
+            }
+          ],
+          "options": [
+            {
+              "key": "C",
+              "text": "Solo A es correcta"
+            },
+            {
+              "key": "D",
+              "text": "Solo B es correcta"
+            },
+            {
+              "key": "E",
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
+            }
+          ],
+          "answer": "F",
+          "explanation": "La cuña va por debajo de la pared gingival, adaptando la matriz y evitando desbordes. La separación es transitoria y es precisamente la que compensa el espesor de la matriz para lograr contacto.",
+          "pages": "321, 339-396"
+        },
+        {
+          "id": "M2-03",
+          "type": "mcq",
+          "title": "Cuando el cuerpo invade la superficie",
+          "stem": "En una clase III amplia, el operador lleva la masa de dentina hasta completar toda la cara vestibular y no deja lugar para otra masa. ¿Qué resultado es más probable?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Una integración mejor que con dos masas, porque la dentina artificial imita por igual ambos tejidos."
+            },
+            {
+              "key": "B",
+              "text": "Una pérdida inmediata de retención, porque la masa de dentina no puede adherirse sobre el esmalte."
+            },
+            {
+              "key": "C",
+              "text": "Un aspecto más traslúcido y grisáceo, porque la masa de dentina transmite casi toda la luz que recibe."
+            },
+            {
+              "key": "D",
+              "text": "Ningún cambio visible, porque en las proximales la anatomía no participa de la percepción del color."
+            },
+            {
+              "key": "E",
+              "text": "Un aspecto más opaco y de valor distinto, porque falta la capa que reproduce la traslucidez del esmalte."
+            }
+          ],
+          "answer": "E",
+          "explanation": "La estratificación reproduce tejidos con distintas propiedades ópticas: la masa de dentina ocupa el cuerpo y debe reservar espacio para el esmalte vestibular, más traslúcido.",
+          "pages": "334-336, 525-548"
+        },
+        {
+          "id": "M2-04",
+          "type": "mcq",
+          "title": "Reproducir el halo azulado",
+          "stem": "En la foto del incisivo homólogo, el tercio incisal muestra una zona que se ve azulada con luz reflejada entre los mamelones. ¿Cómo conviene reproducirla?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Con una masa traslúcida de efecto opalescente entre los mamelones, bajo la capa final de esmalte."
+            },
+            {
+              "key": "B",
+              "text": "Con la masa de dentina más opaca disponible, porque la opacidad refleja las longitudes de onda más largas."
+            },
+            {
+              "key": "C",
+              "text": "Con un composite sin fluorescencia en todo el borde, ya que la falta de emisión genera el reflejo azul."
+            },
+            {
+              "key": "D",
+              "text": "Aumentando el croma de la dentina cervical, para que por contraste el borde incisal parezca azulado."
+            },
+            {
+              "key": "E",
+              "text": "Con un tinte azul intenso sobre la superficie terminada, que se verá idéntico con cualquier tipo de iluminación."
+            }
+          ],
+          "answer": "A",
+          "explanation": "La opalescencia refleja preferentemente azul y transmite naranja; en la estratificación se reproduce con masas traslúcidas opalescentes ubicadas entre los mamelones.",
+          "pages": "525-548"
+        },
+        {
+          "id": "M2-05",
+          "type": "mcq",
+          "title": "Charcos antes del primer",
+          "stem": "En un grabado total de cuarta generación, tras el lavado queda agua acumulada visible sobre la dentina y se aplica directamente el primer. ¿Qué consecuencia es la más esperable?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Había que secar con chorro fuerte hasta dejar la dentina blanquecina, igual que el esmalte recién grabado."
+            },
+            {
+              "key": "B",
+              "text": "No hay consecuencia alguna, porque los monómeros hidrófobos del bond desplazan después toda el agua retenida."
+            },
+            {
+              "key": "C",
+              "text": "El agua acumulada mejora el resultado, porque mantiene más separadas las fibras y no interfiere con el solvente."
+            },
+            {
+              "key": "D",
+              "text": "El exceso de agua diluye el primer y dificulta la infiltración; había que retirarlo sin resecar la dentina."
+            },
+            {
+              "key": "E",
+              "text": "El primer polimeriza de inmediato en contacto con el agua y sella los túbulos sin necesidad de aplicar el bond."
+            }
+          ],
+          "answer": "D",
+          "explanation": "La técnica requiere dentina húmeda, no inundada ni desecada: el exceso diluye y separa fases del primer; la desecación colapsa el colágeno.",
+          "pages": "399-440"
+        },
+        {
+          "id": "M2-06",
+          "type": "mcq",
+          "title": "El barro que deja el instrumento",
+          "stem": "Se talló una preparación con una piedra de grano grueso y a continuación se aplicará un adhesivo autograbante suave. ¿Qué previsión es la más lógica?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Grabar la dentina durante un minuto, porque un autograbante necesita exponer una banda profunda de colágeno."
+            },
+            {
+              "key": "B",
+              "text": "Dejar la superficie como está, porque cuanto más grueso es el barro más calcio ofrece al monómero funcional."
+            },
+            {
+              "key": "C",
+              "text": "Aplicar el adhesivo sin frotar, para no mezclar el barro con el monómero y mantener ambas capas separadas."
+            },
+            {
+              "key": "D",
+              "text": "Regularizar con grano fino o microarenar, para evitar que un barro grueso y compacto limite la infiltración."
+            },
+            {
+              "key": "E",
+              "text": "Eliminar el problema secando la dentina a fondo, ya que la desecación vuelve permeable cualquier barro."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Con adhesivos de pH no tan bajo, el espesor y la densidad del smear layer condicionan la infiltración: conviene un barro delgado y poco compacto (fresas multifilo, piedras finas, microarenado) y aplicación activa.",
+          "pages": "451-453"
+        },
+        {
+          "id": "M2-07",
+          "type": "ab",
+          "title": "Qué cambia en la segunda sesión",
+          "stem": "Se planifica una incrustación con sellado dentinario inmediato.",
+          "statements": [
+            {
+              "key": "A",
+              "text": "Como la dentina ya quedó sellada, al fijar la restauración no hace falta realizar ningún procedimiento adhesivo sobre el diente."
+            },
+            {
+              "key": "B",
+              "text": "La resina aplicada en la primera sesión puede aprovecharse además para elevar un margen y facilitar impresión, prueba e instalación."
+            }
+          ],
+          "options": [
+            {
+              "key": "C",
+              "text": "Solo A es correcta"
+            },
+            {
+              "key": "D",
+              "text": "Solo B es correcta"
+            },
+            {
+              "key": "E",
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
+            }
+          ],
+          "answer": "D",
+          "explanation": "El sellado inmediato protege, mejora la adhesión y puede elevar el margen. En la sesión de fijación igualmente se acondiciona y adhiere sobre el esmalte y sobre la superficie dentinaria sellada.",
+          "pages": "461-463, 704"
+        },
+        {
+          "id": "M2-08",
+          "type": "mcq",
+          "title": "Abrir sin dañar al de al lado",
+          "stem": "Se va a iniciar el acceso palatino de una clase III y el diente vecino está sano y en contacto. ¿Qué secuencia de cuidados es la mejor?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Proteger la cara proximal vecina y abrir con fresa pequeña, angulada hacia la lesión y conservando la pared vestibular."
+            },
+            {
+              "key": "B",
+              "text": "Abrir desde incisal incluyendo el ángulo sano, porque es el recorrido que menos riesgo representa siempre para el diente contiguo."
+            },
+            {
+              "key": "C",
+              "text": "Prescindir de la protección, porque el esmalte vecino se regenera si la lesión accidental es superficial."
+            },
+            {
+              "key": "D",
+              "text": "Eliminar primero la pared vestibular sana para ganar visión y recién después buscar la lesión desde ese lado."
+            },
+            {
+              "key": "E",
+              "text": "Apoyar una fresa cilíndrica gruesa sobre el punto de contacto para separar ambos dientes durante la apertura."
+            }
+          ],
+          "answer": "A",
+          "explanation": "El diente vecino debe protegerse; el acceso se hace con instrumental pequeño (fresa 329), con la angulación más conveniente, preferentemente por palatino para conservar la pared vestibular.",
+          "pages": "299, 301-302"
+        },
+        {
+          "id": "M2-09",
+          "type": "mcq",
+          "title": "Sin brecha y aun así filtrando",
+          "stem": "Al cabo de unos años, una interfaz sin brecha marginal visible muestra degradación en la base de la capa híbrida. ¿Qué mecanismo lo explica mejor?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Microfiltración bacteriana de manera exclusiva, un fenómeno que por definición exige que exista una separación visible entre diente y restauración."
+            },
+            {
+              "key": "B",
+              "text": "Contracción tardía del esmalte, que arrastra la capa híbrida aunque el margen permanezca clínicamente adaptado."
+            },
+            {
+              "key": "C",
+              "text": "Fluorescencia residual del composite, que al absorber luz ultravioleta desintegra de a poco los monómeros del bond."
+            },
+            {
+              "key": "D",
+              "text": "Nanofiltración: porosidades no infiltradas permiten el paso de agua y la actividad enzimática dentro de la propia interfaz."
+            },
+            {
+              "key": "E",
+              "text": "Exceso de mineral en la híbrida, porque la hidroxiapatita remanente atrae enzimas ausentes en el resto de la dentina."
+            }
+          ],
+          "answer": "D",
+          "explanation": "La nanofiltración no requiere brecha: ocurre por espacios submicroscópicos donde el monómero no reemplazó al agua; allí actúan la hidrólisis y las enzimas endógenas.",
+          "pages": "424-431"
+        },
+        {
+          "id": "M2-10",
+          "type": "ab",
+          "title": "Desplazar, no acumular",
+          "stem": "Caja proximal resuelta con la técnica snow plow.",
+          "statements": [
+            {
+              "key": "A",
+              "text": "El fluido que asciende por el empuje de la resina se deja polimerizar en la tronera y se utiliza como refuerzo del contacto."
+            },
+            {
+              "key": "B",
+              "text": "La resina más viscosa busca desplazar al fluido sin polimerizar, de modo que quede solo una película en las zonas irregulares."
+            }
+          ],
+          "options": [
+            {
+              "key": "C",
+              "text": "Solo A es correcta"
+            },
+            {
+              "key": "D",
+              "text": "Solo B es correcta"
+            },
+            {
+              "key": "E",
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
+            }
+          ],
+          "answer": "D",
+          "explanation": "En el snow plow el fluido no se polimeriza antes: la resina lo desplaza, los excesos se retiran de la tronera y se alisa antes de fotoactivar.",
+          "pages": "383"
+        },
+        {
+          "id": "M2-11",
+          "type": "ab",
+          "title": "Copiar o rediseñar la guía palatina",
+          "stem": "Un incisivo tiene una restauración antigua de clase IV que se va a reemplazar.",
+          "statements": [
+            {
+              "key": "A",
+              "text": "Si su forma palatina y su borde incisal son correctos, la llave de silicona puede tomarse sobre ella antes de retirarla."
+            },
+            {
+              "key": "B",
+              "text": "Si la forma existente es deficiente, igualmente conviene copiarla con la llave, porque el paciente ya está habituado a ella."
             }
           ],
           "options": [
@@ -722,20 +1036,84 @@
             }
           ],
           "answer": "C",
-          "explanation": "Preferencia palatina; la concavidad de matriz sí se orienta."
+          "explanation": "La llave reproduce lo que se registra. Sirve una restauración previa solo si su forma es adecuada; si no lo es, se planifica con encerado analógico o digital.",
+          "pages": "495-503"
         },
         {
-          "id": "M2-03",
-          "type": "ab",
-          "title": "Generaciones adhesivas",
-          "statements": [
+          "id": "M2-12",
+          "type": "mcq",
+          "title": "Correcta de día, distinta de noche",
+          "stem": "Una restauración en 2.1 se integra bien con luz natural, pero bajo luz ultravioleta se ve como una zona apagada. ¿Qué explica el hallazgo?",
+          "options": [
             {
               "key": "A",
-              "text": "En 4ª generación primer hidrofílico y bond hidrófugo van separados (capa más hidrófuga); en 5ª/universales simplificados, primer+bond mezclados tienden a capa más hidrofílica."
+              "text": "La opalescencia del material es excesiva y refleja toda la luz ultravioleta como un tono azul de alta saturación."
             },
             {
               "key": "B",
-              "text": "Los universales suelen usarse con grabado selectivo de esmalte y autograbado en dentina, y pueden incorporar 10-MDP."
+              "text": "El material no emite una fluorescencia comparable a la del diente, propiedad que en el natural aporta sobre todo la dentina."
+            },
+            {
+              "key": "C",
+              "text": "El composite tiene un matiz de otra familia, que solo puede percibirse cuando disminuye la intensidad lumínica."
+            },
+            {
+              "key": "D",
+              "text": "La superficie quedó demasiado pulida, y el brillo impide que cualquier radiación excite al esmalte adyacente."
+            },
+            {
+              "key": "E",
+              "text": "El croma elegido es demasiado alto, y esa saturación elevada absorbe toda la luz visible tanto de día como en los ambientes oscuros."
+            }
+          ],
+          "answer": "B",
+          "explanation": "La fluorescencia es la emisión de luz visible al recibir radiación ultravioleta; en el diente natural la dentina es la principal responsable. Un material sin fluorescencia semejante se ve distinto.",
+          "pages": "470-495"
+        },
+        {
+          "id": "M2-13",
+          "type": "mcq",
+          "title": "Lo que el factor C no cuenta",
+          "stem": "Dos cavidades tienen un factor C semejante, pero una mide menos de 1 mm de profundidad y la otra varios milímetros. ¿Qué conclusión es válida?",
+          "options": [
+            {
+              "key": "A",
+              "text": "La superficial genera mucha más tensión, porque al tener menos composite la contracción se concentra allí y no tiene forma de disiparse."
+            },
+            {
+              "key": "B",
+              "text": "Se comportan igual, porque el factor C resume en una sola cifra el volumen, el material y la forma de polimerizar."
+            },
+            {
+              "key": "C",
+              "text": "Solo importa la marca del adhesivo, dado que la geometría deja de influir cuando se usa un sistema universal."
+            },
+            {
+              "key": "D",
+              "text": "Ambas requieren una carga única en bloque, ya que fraccionar altera el factor C calculado antes de restaurar."
+            },
+            {
+              "key": "E",
+              "text": "Pueden comportarse distinto, porque el volumen y la extensión de las paredes adheridas también influyen en la tensión."
+            }
+          ],
+          "answer": "E",
+          "explanation": "El factor C por sí solo no predice la tensión: intervienen además volumen, profundidad (paredes adheridas de más de 1 mm), material, técnica de inserción y fotopolimerización.",
+          "pages": "146-148"
+        },
+        {
+          "id": "M2-14",
+          "type": "ab",
+          "title": "Dos razones para un bisel",
+          "stem": "Clase III en la que el margen vestibular tiene esmalte y el margen gingival quedó en dentina.",
+          "statements": [
+            {
+              "key": "A",
+              "text": "En el margen vestibular, biselar ofrece más superficie de esmalte y facilita disimular la transición entre diente y material."
+            },
+            {
+              "key": "B",
+              "text": "En el margen gingival, la falta de esmalte hace que un bisel pierda su fundamento y que convenga regularizar la pared."
             }
           ],
           "options": [
@@ -757,537 +1135,206 @@
             }
           ],
           "answer": "E",
-          "explanation": "4ª vs. simplificados; universales + MDP + grabado selectivo."
-        },
-        {
-          "id": "M2-04",
-          "type": "ab",
-          "title": "Resin coating y Factor C",
-          "statements": [
-            {
-              "key": "A",
-              "text": "~0,5 mm de flow sobre la capa adhesiva hidrofobiza, limita absorción de agua y amortigua stress; se indica ante alto Factor C."
-            },
-            {
-              "key": "B",
-              "text": "El Factor C solo basta para predecir con exactitud la tensión de contracción y el comportamiento de la interfaz en todos los casos."
-            }
-          ],
-          "options": [
-            {
-              "key": "C",
-              "text": "Solo A es correcta"
-            },
-            {
-              "key": "D",
-              "text": "Solo B es correcta"
-            },
-            {
-              "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
-            }
-          ],
-          "answer": "C",
-          "explanation": "Resin coating útil; Factor C solo no predice todo."
-        },
-        {
-          "id": "M2-05",
-          "type": "ab",
-          "title": "IDS",
-          "statements": [
-            {
-              "key": "A",
-              "text": "Sellar dentina recién expuesta en la 1ª sesión (antes de provisional/medio bucal) mejora la adhesión respecto de adherir dentina “contaminada” recién en la 2ª sesión."
-            },
-            {
-              "key": "B",
-              "text": "IDS solo tiene sentido si se cementa en la misma sesión; si hay provisional, conviene dejar dentina abierta."
-            }
-          ],
-          "options": [
-            {
-              "key": "C",
-              "text": "Solo A es correcta"
-            },
-            {
-              "key": "D",
-              "text": "Solo B es correcta"
-            },
-            {
-              "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
-            }
-          ],
-          "answer": "C",
-          "explanation": "IDS en dentina fresca; no dejar dentina abierta."
-        },
-        {
-          "id": "M2-06",
-          "type": "ab",
-          "title": "Clase IV — pared palatina",
-          "statements": [
-            {
-              "key": "A",
-              "text": "Técnicas válidas incluyen llave de silicona desde restauración previa, encerado en yeso, diseño digital/modelo impreso, o mano alzada con acetato."
-            },
-            {
-              "key": "B",
-              "text": "La única técnica aceptada es modelar de memoria sin ninguna guía."
-            }
-          ],
-          "options": [
-            {
-              "key": "C",
-              "text": "Solo A es correcta"
-            },
-            {
-              "key": "D",
-              "text": "Solo B es correcta"
-            },
-            {
-              "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
-            }
-          ],
-          "answer": "C",
-          "explanation": "Varias técnicas de llave/acetato son válidas."
-        },
-        {
-          "id": "M2-07",
-          "type": "ab",
-          "title": "Color óptico",
-          "statements": [
-            {
-              "key": "A",
-              "text": "Valor = luminosidad (blanco/negro percibido); matiz = familia de color; croma = saturación."
-            },
-            {
-              "key": "B",
-              "text": "Un composite sin fluorescencia puede considerarse ópticamente óptimo; dentina y esmalte carecen de fluorescencia clínicamente relevante."
-            }
-          ],
-          "options": [
-            {
-              "key": "C",
-              "text": "Solo A es correcta"
-            },
-            {
-              "key": "D",
-              "text": "Solo B es correcta"
-            },
-            {
-              "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
-            }
-          ],
-          "answer": "C",
-          "explanation": "Definiciones de color OK; sin fluorescencia no es óptimo."
-        },
-        {
-          "id": "M2-08",
-          "type": "mcq",
-          "title": "Dos restauraciones contiguas (clase III)",
-          "stem": "Si hay dos lesiones proximales contiguas:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Da igual el orden"
-            },
-            {
-              "key": "B",
-              "text": "Planificar cuál hacer primero para no impedir acceso; empezar por la más pequeña suele dejar más referencias"
-            },
-            {
-              "key": "C",
-              "text": "Siempre la más grande primero"
-            },
-            {
-              "key": "D",
-              "text": "Un solo bloque sin matriz"
-            },
-            {
-              "key": "E",
-              "text": "Extraer un diente para acceder"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Orden estratégico; menor primero por referencias."
-        },
-        {
-          "id": "M2-09",
-          "type": "mcq",
-          "title": "Funciones de la cuña",
-          "stem": "Conjunto más completo:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Solo “hacer ruido al morder”"
-            },
-            {
-              "key": "B",
-              "text": "Separar/compensar espesor de matriz, estabilizar y adaptar, evitar sobrecontorno, sellado/perfil de emergencia y proteger papila"
-            },
-            {
-              "key": "C",
-              "text": "Solo grabar esmalte proximal"
-            },
-            {
-              "key": "D",
-              "text": "Sustituir el adhesivo"
-            },
-            {
-              "key": "E",
-              "text": "Aumentar Factor C a propósito"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Funciones múltiples de la cuña."
-        },
-        {
-          "id": "M2-10",
-          "type": "mcq",
-          "title": "Estratificación clase III (esquema)",
-          "stem": "Cuando hay esmalte palatino/proximal y cuerpo dentinario, una secuencia frecuente es:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Solo masa opaca vestibular"
-            },
-            {
-              "key": "B",
-              "text": "Esmalte palatino → esmalte proximal → dentina en cuerpo → esmalte vestibular"
-            },
-            {
-              "key": "C",
-              "text": "Poste + muñón antes de cualquier esmalte"
-            },
-            {
-              "key": "D",
-              "text": "Solo flow hasta el borde incisal"
-            },
-            {
-              "key": "E",
-              "text": "Amalgama + bisel a 90°"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Palatino → proximal → dentina → vestibular."
-        },
-        {
-          "id": "M2-11",
-          "type": "mcq",
-          "title": "Snow plow (clase II)",
-          "stem": "Se asocia a:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Tallado de corona completa"
-            },
-            {
-              "key": "B",
-              "text": "Optimización de pared proximal / manejo de composite (a menudo flow + pasta) para adaptación y control de contracción en caja proximal"
-            },
-            {
-              "key": "C",
-              "text": "Blanqueamiento interno del DET"
-            },
-            {
-              "key": "D",
-              "text": "Única indicación en carillas"
-            },
-            {
-              "key": "E",
-              "text": "Eliminación intencional del reborde marginal sano"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Técnica de pared proximal/contracción."
-        },
-        {
-          "id": "M2-12",
-          "type": "mcq",
-          "title": "Nanofiltración y MMPs",
-          "stem": "La degradación de la capa híbrida se relaciona con:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Solo el color del esmalte"
-            },
-            {
-              "key": "B",
-              "text": "Infiltración incompleta del colágeno, nanofiltración acuosa en la base e activación de MMPs/catepsinas"
-            },
-            {
-              "key": "C",
-              "text": "Exceso de silano en esmalte"
-            },
-            {
-              "key": "D",
-              "text": "Uso exclusivo de chanfer"
-            },
-            {
-              "key": "E",
-              "text": "Fluorescencia del composite"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Nanofiltración + MMPs."
-        },
-        {
-          "id": "M2-13",
-          "type": "mcq",
-          "title": "10-MDP",
-          "stem": "Se destaca porque:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Es tan fuerte como el fosfórico al 37 % y siempre aumenta permeabilidad"
-            },
-            {
-              "key": "B",
-              "text": "Acidez relativamente débil, interacción micromecánica y química (sal MDP-Ca), e hidrofobia al polimerizar vía cadena espaciadora"
-            },
-            {
-              "key": "C",
-              "text": "Solo sirve para grabar zirconio"
-            },
-            {
-              "key": "D",
-              "text": "Reemplaza evaporar solventes"
-            },
-            {
-              "key": "E",
-              "text": "Inactiva MMPs igual que la clorhexidina en todos los casos"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Química MDP-Ca y acidez moderada."
-        },
-        {
-          "id": "M2-14",
-          "type": "mcq",
-          "title": "Smear layer con monómeros de pH débil",
-          "stem": "Si se usan monómeros acídicos de pH ≥ 2 (p. ej. con 10-MDP):",
-          "options": [
-            {
-              "key": "A",
-              "text": "El smear debe ser grueso y compacto “para sellar”"
-            },
-            {
-              "key": "B",
-              "text": "Conviene smear delgado/poco compacto; acabar paredes con corte suave, piedras finas y/o microarenado"
-            },
-            {
-              "key": "C",
-              "text": "No importa el smear"
-            },
-            {
-              "key": "D",
-              "text": "Secar dentina hasta craquelado"
-            },
-            {
-              "key": "E",
-              "text": "Contraindicar piedras de grano fino"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Smear delgado + acabado suave/microarenado."
+          "explanation": "El bisel aporta superficie y estética donde hay esmalte. En un margen gingival en dentina no hay prismas que biselar: se alisa la pared, por ejemplo con recortador de margen.",
+          "pages": "255-258, 309-310"
         },
         {
           "id": "M2-15",
           "type": "mcq",
-          "title": "Opalescencia",
-          "stem": "Definición más fiel:",
+          "title": "Dos proximales, un contacto",
+          "stem": "Hay dos lesiones proximales enfrentadas en incisivos contiguos y ya se restauró la primera. ¿Qué condición conviene cumplir antes de conformar la segunda?",
           "options": [
             {
               "key": "A",
-              "text": "Absorber todo el espectro visible por igual"
+              "text": "Que ambas cavidades compartan una misma carga de composite, separada después con un disco de corte grueso."
             },
             {
               "key": "B",
-              "text": "Reflejar longitudes de onda azules y transmitir naranjas según la luz incidente"
+              "text": "Que se dejen excesos proximales en la primera, que luego se desgastarán junto con los de la segunda de una vez."
             },
             {
               "key": "C",
-              "text": "Sinónimo estricto de fluorescencia"
+              "text": "Que la primera tenga su contorno proximal terminado y regular, para construir el contacto contra una forma definida."
             },
             {
               "key": "D",
-              "text": "Solo un efecto radiográfico"
+              "text": "Que se retire la protección del diente ya restaurado, para que el adhesivo de la segunda moje también la primera."
             },
             {
               "key": "E",
-              "text": "Propiedad exclusiva del zirconio"
+              "text": "Que la primera quede sin polimerizar por completo, para que ambas se unan y formen un contacto más resistente."
             }
           ],
-          "answer": "B",
-          "explanation": "Definición de opalescencia."
+          "answer": "C",
+          "explanation": "En restauraciones contiguas se resuelve una por vez, aislando la vecina; la primera define la referencia de contorno y contacto para la segunda y debe quedar sin excesos ni uniones.",
+          "pages": "314-325"
         },
         {
           "id": "M2-16",
           "type": "mcq",
-          "title": "Factor C en lesiones cervicales planas",
-          "stem": "Tiende a ser:",
+          "title": "Identificar un sistema por lo que trae",
+          "stem": "Un adhesivo se presenta con un primer acídico y un bond en frascos separados, y se usa sin lavar sobre dentina. ¿Qué descripción es correcta?",
           "options": [
             {
               "key": "A",
-              "text": "Máximo posible"
+              "text": "Es un ionómero fluido: el primer acídico elimina por completo el barro y el bond libera calcio hacia la pulpa."
             },
             {
               "key": "B",
-              "text": "Menor que en cavidades box-like profundas con muchas paredes adheridas"
+              "text": "Es un todo en uno: los dos frascos indican que ácido, primer y bond se polimerizan por separado en tres tiempos."
             },
             {
               "key": "C",
-              "text": "Independiente de la geometría"
+              "text": "Es un autograbante de dos pasos: no hay lavado y conserva una capa de bond separada, comparativamente más hidrófoba."
             },
             {
               "key": "D",
-              "text": "Solo función del color del adhesivo"
+              "text": "Es un sistema de cuarta generación: requiere ácido fosfórico previo sobre la dentina y lavado profuso, aunque el primer ya sea acídico."
             },
             {
               "key": "E",
-              "text": "Irrelevante porque el flow no contrae"
+              "text": "Es un sistema de quinta generación: el primer y el bond vienen premezclados y se aplican tras grabar y lavar."
             }
           ],
-          "answer": "B",
-          "explanation": "Geometría plana → menor Factor C."
+          "answer": "C",
+          "explanation": "El primer acídico acondiciona e imprima sin lavado y el bond va aparte: es la lógica del autograbante de dos pasos. Mantener el bond separado favorece una capa final menos hidrófila que en los todo en uno.",
+          "pages": "399-423"
         },
         {
           "id": "M2-17",
-          "type": "mcq",
-          "title": "Terminación en clase III que involucra líneas de transición",
-          "stem": "Más coherente con el material:",
-          "options": [
+          "type": "ab",
+          "title": "Dónde rinde la fibra",
+          "stem": "Cavidad profunda con alto factor C y dentina de pobre potencial adhesivo.",
+          "statements": [
             {
               "key": "A",
-              "text": "Nunca biselar aunque se vea el margen"
+              "text": "Una fibra de polietileno en espesor reducido sobre la pared puede ayudar a absorber la tensión de la contracción."
             },
             {
               "key": "B",
-              "text": "Bisel/alisado estratégico (p. ej. ~45°, extensión ~1,5–2 mm cuando corresponde) con piedra superfina; cuidar pigmentos del detector por estética"
-            },
+              "text": "Para que la fibra cumpla su función debe quedar adaptada e incluida en resina, sin quedar expuesta a la superficie oclusal."
+            }
+          ],
+          "options": [
             {
               "key": "C",
-              "text": "Solo recortador de gingival, nunca piedra"
+              "text": "Solo A es correcta"
             },
             {
               "key": "D",
-              "text": "Obliga siempre a carilla"
+              "text": "Solo B es correcta"
             },
             {
               "key": "E",
-              "text": "Acceso exclusivamente vestibular para “ver mejor el color”"
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
             }
           ],
-          "answer": "B",
-          "explanation": "Bisel estratégico y cuidado estético."
+          "answer": "E",
+          "explanation": "La fibra actúa como capa amortiguadora incorporada a la matriz resinosa, adaptada íntimamente a la dentina y cubierta por composite.",
+          "pages": "443-446, 712-732"
         },
         {
           "id": "M2-18",
-          "type": "mcq",
-          "title": "Protocolo 4ª generación (idea central)",
-          "stem": "Orden conceptual correcto:",
-          "options": [
+          "type": "ab",
+          "title": "Atribuir cada propiedad",
+          "stem": "Se analiza la molécula de 10-MDP.",
+          "statements": [
             {
               "key": "A",
-              "text": "Bond → primer → ácido"
+              "text": "Su acidez es tan intensa que sobre esmalte sin grabar reproduce el patrón microrretentivo que logra el ácido fosfórico."
             },
             {
               "key": "B",
-              "text": "Ácido fosfórico 32–37 % ~15 s (esmalte/dentina según protocolo) → lavado → (CHX 2 % si se indica) → secado controlado → primer → bond → polimerizar"
-            },
+              "text": "La cadena espaciadora de diez carbonos es la porción que reacciona químicamente con el calcio de la hidroxiapatita."
+            }
+          ],
+          "options": [
             {
               "key": "C",
-              "text": "Solo universal sin evaporar solvente"
+              "text": "Solo A es correcta"
             },
             {
               "key": "D",
-              "text": "Grabar 60 s dentina siempre"
+              "text": "Solo B es correcta"
             },
             {
               "key": "E",
-              "text": "Omitir lavado para “dejar minerales”"
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
             }
           ],
-          "answer": "B",
-          "explanation": "Secuencia etch-and-rinse 4ª."
+          "answer": "F",
+          "explanation": "Es un monómero de acidez débil, por lo que se aconseja grabar selectivamente el esmalte. La unión con el calcio la aporta el grupo éster fosfórico; la cadena larga aporta hidrofobicidad.",
+          "pages": "448-450"
         },
         {
           "id": "M2-19",
           "type": "mcq",
-          "title": "Fibras de polietileno (stress)",
-          "stem": "En alto Factor C / dentina de bajo potencial adhesivo, una estrategia citada es:",
+          "title": "Resolver antes de adherir",
+          "stem": "Caja proximal profunda en 1.6: con matriz y cuña colocadas persiste una luz en la pared gingival. El alumno propone sellarla con adhesivo y composite fluido. ¿Qué corresponde?",
           "options": [
             {
               "key": "A",
-              "text": "Ignorar el stress"
+              "text": "Cargar el composite en un solo bloque, para que el peso del material empuje la matriz contra la pared."
             },
             {
               "key": "B",
-              "text": "Capa elástica (p. ej. fibras ≤ ~1 mm o resin coating) para absorber contracción del composite de dentina"
+              "text": "Aceptar la propuesta, porque el fluido rellena la brecha y sus excesos se eliminan sin dificultad al finalizar."
             },
             {
               "key": "C",
-              "text": "Una sola masa de 5 mm"
+              "text": "Aplicar el adhesivo primero y ajustar la cuña después de polimerizar, para no desplazar la matriz antes de tiempo."
             },
             {
               "key": "D",
-              "text": "Solo ionómero sin adhesión"
+              "text": "Retirar la cuña y confiar en el anillo, que por sí solo sella la pared gingival y evita cualquier desborde."
             },
             {
               "key": "E",
-              "text": "Perno colado en piezas vitales"
+              "text": "Corregir la adaptación de matriz y cuña, o resolver el margen profundo, antes de iniciar el protocolo adhesivo."
             }
           ],
-          "answer": "B",
-          "explanation": "Capa elástica / fibras ante alto stress."
+          "answer": "E",
+          "explanation": "Sin sellado gingival hay riesgo de desborde, contaminación y falta de adaptación. Se resuelve el campo (matriz, cuña o elevación del margen) antes de adherir.",
+          "pages": "339-396, 735-737"
         },
         {
           "id": "M2-20",
           "type": "mcq",
-          "title": "Integración — clase II + adhesión",
-          "stem": "Paciente con caja proximal profunda, alto Factor C y adhesivo universal simplificado. Conducta más alineada:",
+          "title": "Cuando el margen no cruza",
+          "stem": "En una clase III con acceso palatino, el borde vestibular queda dentro del área proximal, sin alcanzar la línea de transición ni verse de frente. ¿Qué terminación es la más conservadora?",
           "options": [
             {
               "key": "A",
-              "text": "Una sola carga de pasta hasta el margen oclusal sin aislamiento"
+              "text": "Transformar la cavidad en clase IV, para que el margen quede en una zona donde sea más sencillo estratificar."
             },
             {
               "key": "B",
-              "text": "Aislamiento, remoción selectiva con sellado periférico, grabado selectivo de esmalte, adhesivo bien evaporado, resin coating/flow, estratificación/snow plow en proximal, control oclusal"
+              "text": "Llevar un bisel de 2 mm sobre toda la cara vestibular, porque cualquier clase III exige cruzar la línea de transición para ocultar la interfaz."
             },
             {
               "key": "C",
-              "text": "Grabar dentina 60 s y secar a chorro fuerte"
+              "text": "Regularizar el borde sin extender un bisel estético amplio, porque allí no aporta disimulo que justifique el desgaste."
             },
             {
               "key": "D",
-              "text": "Cementar un inlay sin IDS ni biobase aunque la dentina quede abierta al provisional"
+              "text": "Preparar un hombro de 90° hacia vestibular, que oculta la interfaz mejor que cualquier terminación inclinada."
             },
             {
               "key": "E",
-              "text": "Usar solo mate cavitario sin adhesivo moderno"
+              "text": "Llevar un bisel de 2 mm sobre la cara vestibular, porque toda clase III requiere cruzar la línea de transición."
             }
           ],
-          "answer": "B",
-          "explanation": "Protocolo integrado clase II + adhesión."
+          "answer": "C",
+          "explanation": "El bisel amplio se justifica cuando el borde compromete la línea de transición y es visible. Si no, se regulariza y se conserva esmalte.",
+          "pages": "294, 309-310"
         }
       ]
     },
@@ -1299,15 +1346,16 @@
         {
           "id": "M3-01",
           "type": "ab",
-          "title": "RPT — materiales y terminaciones",
+          "title": "Fuera de la boca",
+          "stem": "Se compara una restauración directa extensa con una indirecta parcial para el mismo molar.",
           "statements": [
             {
               "key": "A",
-              "text": "Disilicato de litio es grabable (unión micromecánica) y de alta resistencia; zirconio es más difícil de adherir pero puede apoyarse en MDP, con muy alta resistencia."
+              "text": "Al confeccionarse fuera de la boca, la indirecta limita la contracción en el diente principalmente a la capa de fijación."
             },
             {
               "key": "B",
-              "text": "Un hombro a 90° protege mejor los prismas de esmalte que un chanfer moderado; por eso es la elección habitual con monolíticos de poco desgaste."
+              "text": "Por ese mismo motivo, la indirecta deja de ser sensible al aislamiento y al protocolo adhesivo en la sesión de colocación."
             }
           ],
           "options": [
@@ -1329,20 +1377,22 @@
             }
           ],
           "answer": "C",
-          "explanation": "DSL grabable vs. Zr vía MDP; hombro 90° protege mal."
+          "explanation": "La confección extraoral reduce la tensión de contracción y facilita anatomía y contactos, pero la fijación adhesiva sigue exigiendo campo controlado y protocolo correcto para diente y restauración.",
+          "pages": "636-646, 769-800"
         },
         {
           "id": "M3-02",
           "type": "ab",
-          "title": "DET y perno colado",
+          "title": "Dos modos de guiar el desgaste",
+          "stem": "Planificación de carillas en el sector anterior.",
           "statements": [
             {
               "key": "A",
-              "text": "Un perno metálico colado no “refuerza”: debilita mecánica, biológica y estructuralmente; el mayor refuerzo son tejidos sanos conservados y reconexión adhesiva."
+              "text": "Una llave de silicona obtenida del encerado permite verificar durante el tallado cuánto espacio quedó respecto del volumen final."
             },
             {
               "key": "B",
-              "text": "El éxito a largo plazo del DET depende mucho del sellado coronario/restauración adecuada, no solo del sellado apical."
+              "text": "Tallar a través del mock-up permite referir la profundidad de las muescas a la forma planificada y no a la superficie inicial."
             }
           ],
           "options": [
@@ -1364,625 +1414,596 @@
             }
           ],
           "answer": "E",
-          "explanation": "Perno colado debilita; sellado coronario crítico."
+          "explanation": "La llave (verificación) y el tallado sobre el mock-up (referencia directa) relacionan el desgaste con el volumen final, lo que evita eliminar tejido de más.",
+          "pages": "895-911"
         },
         {
           "id": "M3-03",
-          "type": "ab",
-          "title": "Anclaje en RPT",
-          "statements": [
+          "type": "mcq",
+          "title": "Cúspides con reglas distintas",
+          "stem": "En un molar tratado se decide cubrir una cúspide palatina y una vestibular. ¿Qué planteo es coherente con las guías de recubrimiento?",
+          "options": [
             {
               "key": "A",
-              "text": "El anclaje es la resistencia de la interfase restauración/diente a que fuerzas intrusivas/extrusivas funcionales y parafuncionales separen ambas fases."
+              "text": "La palatina nunca se recubre, porque las cúspides de ese lado no intervienen en la distribución de las cargas."
             },
             {
               "key": "B",
-              "text": "Hoy el anclaje es solo mecánico; la adhesión no aporta en RPT."
-            }
-          ],
-          "options": [
+              "text": "Ambas se reducen menos de medio milímetro, porque los materiales adhesivos no requieren espesor para resistir."
+            },
             {
               "key": "C",
-              "text": "Solo A es correcta"
+              "text": "La palatina admite una reducción plana de unos 2 a 3 mm; en la vestibular hay más variantes según estructura y estética."
             },
             {
               "key": "D",
-              "text": "Solo B es correcta"
+              "text": "La vestibular debe quedar sin cobertura para no comprometer la estética, aunque esté debilitada o fisurada."
             },
             {
               "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
+              "text": "Ambas cúspides exigen exactamente la misma terminación y el mismo desgaste en todos los casos, sin que la estética ni el remanente modifiquen la decisión."
             }
           ],
           "answer": "C",
-          "explanation": "Definición de anclaje; hoy también es adhesivo."
+          "explanation": "Las cúspides palatinas o linguales pueden reducirse de forma simple (alrededor de 2 a 3 mm, terminación plana); las vestibulares admiten reducción mínima, media o cobertura completa según remanente y estética.",
+          "pages": "820-822"
         },
         {
           "id": "M3-04",
-          "type": "ab",
-          "title": "Directas vs. indirectas parciales",
-          "statements": [
+          "type": "mcq",
+          "title": "Compensar un muñón corto",
+          "stem": "Premolar con muñón de poca altura y paredes con convergencia adecuada. ¿Qué razonamiento sobre el anclaje es el más coherente?",
+          "options": [
             {
               "key": "A",
-              "text": "Indirecta parcial se indica ante gran pérdida estructural, cajas amplias, cúspides involucradas, límites poco visibles/difícil acceso o necesidad de nivelar planos/aumentar DV."
+              "text": "La altura no participa del anclaje, que depende exclusivamente del color y la viscosidad del medio cementante."
             },
             {
               "key": "B",
-              "text": "Frente a directas, las indirectas suelen permitir mejores contactos/anatomía y menor stress de contracción de polimerización en boca."
-            }
-          ],
-          "options": [
+              "text": "Conviene aumentar la convergencia de las paredes hasta unos 20°, porque al facilitar el asentamiento de la restauración se compensa toda la altura que falta."
+            },
             {
               "key": "C",
-              "text": "Solo A es correcta"
+              "text": "Lo indicado es dejar paredes divergentes con ángulos vivos, que generan traba frente a fuerzas extrusivas."
             },
             {
               "key": "D",
-              "text": "Solo B es correcta"
+              "text": "La menor altura reduce superficie y resistencia, por lo que hay que sumar adhesión y aprovechar toda geometría útil sin desgastar de más."
             },
             {
               "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
+              "text": "Basta con pulir las paredes al máximo, ya que una superficie lisa ofrece más área de contacto que una regular."
             }
           ],
-          "answer": "E",
-          "explanation": "Indicaciones y ventajas de indirectas parciales."
+          "answer": "D",
+          "explanation": "El anclaje depende de superficie, altura y convergencia (cerca de 6 a 10°) y hoy en gran medida de la adhesión. Con poca altura se debe sumar adhesión y forma complementaria, no aumentar la convergencia.",
+          "pages": "581-597"
         },
         {
           "id": "M3-05",
-          "type": "ab",
-          "title": "Férula",
-          "statements": [
+          "type": "mcq",
+          "title": "Reforzar no es rellenar el conducto",
+          "stem": "Un molar tratado conserva varias paredes. El operador propone un perno colado “para reforzar la raíz”. ¿Cuál es la mejor respuesta?",
+          "options": [
             {
               "key": "A",
-              "text": "Ferrule: remanente coronario circunferencial de ~1–2 mm (ideal ~2 mm) de altura que la corona abraza, mejorando distribución de fuerzas y resistencia a la fractura."
+              "text": "El perno conviene si se talla más ancho el conducto, porque un mayor diámetro aumenta la resistencia radicular."
             },
             {
               "key": "B",
-              "text": "La ausencia de férula se compensa por completo con cualquier poste de fibra, según el énfasis de la clase."
-            }
-          ],
-          "options": [
+              "text": "El perno no refuerza: exige desgaste adicional; conviene conservar tejido y reconectar paredes con adhesión."
+            },
             {
               "key": "C",
-              "text": "Solo A es correcta"
+              "text": "El perno puede reemplazar a la cobertura cuspídea, porque sostiene las cúspides desde el interior del diente."
             },
             {
               "key": "D",
-              "text": "Solo B es correcta"
+              "text": "El perno es obligatorio en todo diente tratado, ya que la pérdida de humedad lo vuelve frágil e irrecuperable."
             },
             {
               "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
+              "text": "El perno refuerza siempre que sea metálico, porque su rigidez absorbe las cargas antes de que lleguen a la raíz."
             }
           ],
-          "answer": "C",
-          "explanation": "Ferrule 1–2 mm; el poste no compensa del todo su ausencia."
+          "answer": "B",
+          "explanation": "El perno colado debilita desde lo mecánico, biológico y estructural. El mayor aporte viene del tejido sano conservado y la restauración adhesiva con la cobertura que corresponda.",
+          "pages": "813-815"
         },
         {
           "id": "M3-06",
-          "type": "ab",
-          "title": "Carillas — mock-up",
-          "statements": [
+          "type": "mcq",
+          "title": "El separador marca la diferencia",
+          "stem": "Un laboratorio ofrece modelo impreso para confeccionar una incrustación de resina. ¿Qué precaución es crítica en comparación con un modelo flexible?",
+          "options": [
             {
               "key": "A",
-              "text": "El mock-up comunica con el paciente y las llaves (indirecta/directa) guían el desgaste según el volumen final deseado."
+              "text": "Aislar correctamente el modelo con separador, porque si falla la resina puede quedar unida a él."
             },
             {
               "key": "B",
-              "text": "Siempre se talla a dentina profunda “por si acaso”, sin redondear el ángulo incisal."
-            }
-          ],
-          "options": [
+              "text": "Humedecer el modelo con adhesivo, que actúa como separador y a la vez mejora la precisión proximal."
+            },
             {
               "key": "C",
-              "text": "Solo A es correcta"
+              "text": "Grabar el modelo con fluorhídrico, para que la restauración quede retenida mientras se estratifica y pule."
             },
             {
               "key": "D",
-              "text": "Solo B es correcta"
+              "text": "Ninguna, porque las resinas de impresión repelen los composites y el retiro es automático en todos los casos."
             },
             {
               "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
+              "text": "Evitar controlar los contactos en él, porque un modelo impreso reproduce menos detalle que cualquier otro."
             }
           ],
-          "answer": "C",
-          "explanation": "Mock-up/llaves guían; no tallar “de más” ni ángulos agudos."
+          "answer": "A",
+          "explanation": "En el modelo impreso el uso de separador es crítico, a diferencia del flexible o semirrígido en silicona, que no lo requieren.",
+          "pages": "780-800"
         },
         {
           "id": "M3-07",
-          "type": "ab",
-          "title": "Adhesión del poste",
-          "statements": [
+          "type": "mcq",
+          "title": "Cúspides que se abren",
+          "stem": "Se compara la flexión cuspídea de un molar intacto con la del mismo molar tratado y con una cavidad MOD. ¿Qué interpretación es correcta?",
+          "options": [
             {
               "key": "A",
-              "text": "Lo crítico suele ser la adhesión al conducto (no al poste); conviene protocolos autoacondicionantes/autopolimerizables o duales específicos."
+              "text": "La flexión disminuye al perder los rebordes, porque cada cúspide queda libre y deja de transmitir tensiones."
             },
             {
               "key": "B",
-              "text": "El potencial adhesivo radicular es excelente y uniforme de coronal a apical."
-            }
-          ],
-          "options": [
+              "text": "La flexión solo importa en dientes vitales, ya que sin pulpa las cúspides no reciben carga masticatoria."
+            },
             {
               "key": "C",
-              "text": "Solo A es correcta"
+              "text": "La flexión puede multiplicarse muchas veces, lo que favorece fisuras y fundamenta evaluar el recubrimiento cuspídeo."
             },
             {
               "key": "D",
-              "text": "Solo B es correcta"
+              "text": "La flexión se mantiene prácticamente igual en ambos casos, porque depende del esmalte vestibular y no de las estructuras que se hayan eliminado."
             },
             {
               "key": "E",
-              "text": "Ambas son correctas"
-            },
-            {
-              "key": "F",
-              "text": "Ninguna es correcta"
+              "text": "La flexión aumenta apenas unos pocos micrones, por lo que no modifica la elección de la restauración."
             }
           ],
           "answer": "C",
-          "explanation": "Cuello de botella = conducto; adhesión radicular desfavorable."
+          "explanation": "Un diente intacto flexiona unos pocos micrones y con MOD y acceso endodóntico se describen valores de hasta alrededor de 180: la deflexión favorece cracks y fracturas.",
+          "pages": "660-662"
         },
         {
           "id": "M3-08",
           "type": "mcq",
-          "title": "Geometría de anclaje",
-          "stem": "Mejora el anclaje mecánico clásico:",
+          "title": "Tres materiales, tres tratamientos",
+          "stem": "Llega del laboratorio una incrustación de zirconio y la asistente prepara ácido fluorhídrico y silano, como en el caso anterior de disilicato. ¿Qué corresponde indicar?",
           "options": [
             {
               "key": "A",
-              "text": "Máxima convergencia (>20°) y preparación baja"
+              "text": "Corresponde omitir cualquier tratamiento, ya que el zirconio se une químicamente a todo cemento resinoso."
             },
             {
               "key": "B",
-              "text": "Convergencia ~6–10°, buena relación alto/ancho (más altura → más anclaje) y mayor superficie"
+              "text": "Solo debe aplicarse silano, porque al carecer de fase vítrea no necesita ninguna preparación micromecánica."
             },
             {
               "key": "C",
-              "text": "Paredes divergentes y ángulos agudos"
+              "text": "Es correcto, aunque conviene duplicar el tiempo de fluorhídrico porque el zirconio es más resistente al ácido."
             },
             {
               "key": "D",
-              "text": "Un solo plano vestibular siempre en anteriores"
+              "text": "Hay que grabarlo con ácido fosfórico al 37 %, que genera en él las mismas microrretenciones que en esmalte."
             },
             {
               "key": "E",
-              "text": "Hombro a 90° obligatorio en todos los monolíticos"
+              "text": "No sirve ese protocolo: el zirconio no se graba así y se trata con arenado y un primer o cemento con MDP."
             }
           ],
-          "answer": "B",
-          "explanation": "Convergencia 6–10° y altura."
+          "answer": "E",
+          "explanation": "El grabado fluorhídrico y silano son para cerámicas vítreas; el zirconio requiere arenado y química específica (10-MDP).",
+          "pages": "599-614, 775-780"
         },
         {
           "id": "M3-09",
-          "type": "mcq",
-          "title": "Vestibular en dos planos (anteriores)",
-          "stem": "Preparar vestibular en un solo plano:",
-          "options": [
+          "type": "ab",
+          "title": "Alarmas que no se anulan",
+          "stem": "Molar con una fisura en el piso de una caja, istmo ancho y cúspides delgadas, sin dolor.",
+          "statements": [
             {
               "key": "A",
-              "text": "Aleja de la pulpa y aumenta anclaje"
+              "text": "La ausencia de síntomas permite descartar que la fisura y las dimensiones comprometan estructuralmente a la pieza."
             },
             {
               "key": "B",
-              "text": "Acerca innecesariamente a la pulpa y hace perder anclaje; tercio gingival (anclaje) vs. medio/incisal (estética) se piensan en planos"
-            },
+              "text": "Como una de las cúspides aún conserva su esmalte intacto, los demás criterios dejan de pesar en la decisión restauradora."
+            }
+          ],
+          "options": [
             {
               "key": "C",
-              "text": "Solo se usa en molares"
+              "text": "Solo A es correcta"
             },
             {
               "key": "D",
-              "text": "Elimina provisionales"
+              "text": "Solo B es correcta"
             },
             {
               "key": "E",
-              "text": "Sustituye el mock-up"
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
             }
           ],
-          "answer": "B",
-          "explanation": "Dos planos; un plano acerca a pulpa."
+          "answer": "F",
+          "explanation": "El compromiso estructural se evalúa con cracks, ancho de istmo, grosor cuspídeo y profundidad. La falta de dolor o una zona intacta no anulan las alertas.",
+          "pages": "671-675"
         },
         {
           "id": "M3-10",
           "type": "mcq",
-          "title": "Jerarquía estructural (posteriores)",
-          "stem": "De mayor a menor impacto al perderse:",
+          "title": "Integrar un molar tratado",
+          "stem": "Primer molar inferior tratado, preparación MOD con paredes delgadas, buen sellado apical y cámara pulpar amplia. ¿Qué plan es el más defendible?",
           "options": [
             {
               "key": "A",
-              "text": "Cúspides → techo → rebordes → dentina interaxial"
+              "text": "Optimizar adhesión y reconstruir en cámara, con cobertura cuspídea como un endocrown, sin perno rutinario."
             },
             {
               "key": "B",
-              "text": "Dentina interaxial/central → rebordes marginales → techo de cámara → cúspides intactas"
+              "text": "Mantener un provisorio durante un año para comprobar la salud apical antes de proteger las paredes."
             },
             {
               "key": "C",
-              "text": "Solo el color del esmalte"
+              "text": "Reducir todas las paredes hasta la encía para obtener altura uniforme y confiar en la férula resultante."
             },
             {
               "key": "D",
-              "text": "Solo el istmo de 0,5 mm"
+              "text": "Colocar un perno colado en cada conducto y luego decidir si la cavidad necesita alguna restauración."
             },
             {
               "key": "E",
-              "text": "Solo la amalgama previa"
+              "text": "Obturar con composite directo sin cubrir cúspides, porque la endodoncia redujo la carga que recibe la pieza."
             }
           ],
-          "answer": "B",
-          "explanation": "Jerarquía estructural citada en clase."
+          "answer": "A",
+          "explanation": "Con MOD en un diente tratado se indica recubrimiento cuspídeo; en molares la cámara ofrece superficie para endocrown, y el anclaje intrarradicular no se justifica de rutina.",
+          "pages": "818-826"
         },
         {
           "id": "M3-11",
           "type": "mcq",
-          "title": "Criterios de compromiso estructural",
-          "stem": "Alertas destacadas:",
+          "title": "Cuando casi no queda corona",
+          "stem": "Incisivo tratado con apenas 1 mm de remanente coronario. ¿Qué esquema de reconstrucción sigue el algoritmo propuesto y con qué advertencia?",
           "options": [
             {
               "key": "A",
-              "text": "Cracks; istmo >2 mm; pared cuspídea ~3 mm; profundidad ~4 mm"
+              "text": "Muñón de resina sin anclaje, sabiendo que a menor remanente la adhesión coronaria alcanza por sí sola."
             },
             {
               "key": "B",
-              "text": "Solo el ICDAS del diente vecino"
+              "text": "Perno colado ancho y largo, sabiendo que su rigidez vuelve innecesario conservar el tejido que queda."
             },
             {
               "key": "C",
-              "text": "Solo el precio del disilicato"
+              "text": "Corona directa sobre el conducto desobturado, sabiendo que el cemento ocupa el lugar del muñón perdido."
             },
             {
               "key": "D",
-              "text": "Fluorescencia del composite"
+              "text": "Poste de fibra con muñón de resina, sabiendo que el poste no sustituye la falta de férula."
             },
             {
               "key": "E",
-              "text": "Número de hilos retractores"
+              "text": "Solo fibras superficiales en la cámara, sabiendo que reemplazan por completo la función de la férula."
             }
           ],
-          "answer": "A",
-          "explanation": "Cracks / istmo / pared / profundidad."
+          "answer": "D",
+          "explanation": "Con 0 a 2 mm de remanente el algoritmo propone poste y resina; la evidencia citada muestra que ningún sistema compensa del todo la ausencia de férula.",
+          "pages": "855-860"
         },
         {
           "id": "M3-12",
           "type": "mcq",
-          "title": "UAD y cracks",
+          "title": "El problema visto desde incisal",
+          "stem": "En un incisivo preparado para corona, la cara vestibular se talló en un solo plano paralelo al tercio gingival. Al probar la restauración, ¿qué problema es más probable?",
           "options": [
             {
               "key": "A",
-              "text": "Ignorar cracks si el diente es vital"
+              "text": "Falta de espacio en el sector incisal, con una restauración sobrecontorneada o de estética pobre en ese tercio."
             },
             {
               "key": "B",
-              "text": "Evitar propagación; la UAD puede detener cracks; resistencia de la región UAD citada ~48–52 MPa en bibliografía referida"
+              "text": "Ningún problema, porque la anatomía vestibular de un incisivo es plana desde el cuello hasta el borde."
             },
             {
               "key": "C",
-              "text": "La UAD no existe en posteriores"
+              "text": "Falta de espacio gingival exclusivamente, ya que el plano único siempre sigue la inclinación del tercio incisal."
             },
             {
               "key": "D",
-              "text": "Todo crack indica extracción"
+              "text": "Pérdida total del eje de inserción, porque un único plano vestibular impide asentar cualquier restauración."
             },
             {
               "key": "E",
-              "text": "Solo importan en carillas"
+              "text": "Exceso de espacio en el borde incisal, con exposición pulpar inevitable en la zona del cíngulo palatino."
             }
           ],
-          "answer": "B",
-          "explanation": "Manejo de cracks y rol de UAD."
+          "answer": "A",
+          "explanation": "La cara vestibular es convexa y se reduce en dos planos. Seguir solo el gingival deja sin espacio el tercio incisal; seguir solo el incisal compromete el anclaje y puede acercar a la pulpa.",
+          "pages": "617-631"
         },
         {
           "id": "M3-13",
-          "type": "mcq",
-          "title": "Build-up / IDS / biobase",
-          "stem": "Buscan, entre otras cosas:",
-          "options": [
+          "type": "ab",
+          "title": "Antes de elevar el margen",
+          "stem": "Margen proximal subgingival en un premolar que recibirá una restauración adherida.",
+          "statements": [
             {
               "key": "A",
-              "text": "Aumentar desgaste innecesario"
+              "text": "Si puede aislarse de forma suficiente y se respeta el ancho biológico, elevar el margen es una alternativa antes de la impresión o escaneo."
             },
             {
               "key": "B",
-              "text": "Geometría adecuada sin desgaste excesivo, proteger dentina, estabilizar capa híbrida y mejorar cementado"
-            },
+              "text": "Cuando el margen profundo invade el espacio biológico, el problema no se resuelve solo con técnica adhesiva y requiere otro abordaje."
+            }
+          ],
+          "options": [
             {
               "key": "C",
-              "text": "Eliminar siempre el reborde marginal sano"
+              "text": "Solo A es correcta"
             },
             {
               "key": "D",
-              "text": "Reemplazar aislamiento absoluto"
+              "text": "Solo B es correcta"
             },
             {
               "key": "E",
-              "text": "Obligar perno metálico"
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
             }
           ],
-          "answer": "B",
-          "explanation": "Geometría + protección + adhesión."
+          "answer": "E",
+          "explanation": "La elevación de margen requiere sondeo previo, aislamiento posible y respeto de la inserción; los casos que la invaden necesitan tratamiento periodontal complementario.",
+          "pages": "735-737"
         },
         {
           "id": "M3-14",
           "type": "mcq",
-          "title": "DME",
-          "stem": "Principio clave:",
+          "title": "Dónde estaba el éxito",
+          "stem": "Con tratamiento endodóntico considerado adecuado, se informa que la proporción sin patología apical cae a cerca de la mitad cuando la restauración coronaria es deficiente. ¿Qué conclusión es válida?",
           "options": [
             {
               "key": "A",
-              "text": "Invadir libremente la inserción de fibras conectivas"
+              "text": "El sellado apical correcto garantiza por sí mismo el éxito, y la restauración coronaria influye solamente en la estética y en la función masticatoria."
             },
             {
               "key": "B",
-              "text": "Elevar márgenes profundos en contexto adhesivo, con sondaje previo y sin invadir la inserción"
+              "text": "La diferencia se debe al tipo de perno, que es la única variable coronaria relacionada con la infección."
             },
             {
               "key": "C",
-              "text": "Solo aplica a carillas feldespáticas"
+              "text": "El provisorio puede mantenerse indefinidamente, porque la gutapercha impide por sí sola la recontaminación."
             },
             {
               "key": "D",
-              "text": "Sustituye endodoncia en pulpitis irreversible"
+              "text": "El resultado biológico depende también del sellado coronario, por lo que restaurar bien y pronto es parte del tratamiento."
             },
             {
               "key": "E",
-              "text": "Se hace sin aislamiento"
+              "text": "Toda pieza con restauración deficiente debe extraerse, ya que la contaminación coronaria es irreversible."
             }
           ],
-          "answer": "B",
-          "explanation": "DME sin invadir inserción."
+          "answer": "D",
+          "explanation": "Las cifras citadas muestran cerca de 90 % sin infección apical con buenas restauraciones frente a alrededor de 44 % con sellado coronario deficiente: el éxito del DET incluye la restauración.",
+          "pages": "807"
         },
         {
           "id": "M3-15",
-          "type": "mcq",
-          "title": "Fijación cerámica grabable vs. resina",
-          "options": [
+          "type": "ab",
+          "title": "Capas con funciones distintas",
+          "stem": "Molar con paredes irregulares antes de una incrustación.",
+          "statements": [
             {
               "key": "A",
-              "text": "Disilicato: HF + silano (+ adhesivo/cemento resinoso); resinas CAD/CAM: arenado (+ silano/adhesivo según protocolo)"
+              "text": "Como el material de reconstrucción reemplaza dentina, ya no es necesario realizar previamente el sellado dentinario."
             },
             {
               "key": "B",
-              "text": "Zirconio se graba igual que feldespato con HF 20 s siempre"
-            },
+              "text": "Una base adhesiva sobre dentina sellada permite regularizar retenciones sin tener que eliminar tejido sano para lograr expulsividad."
+            }
+          ],
+          "options": [
             {
               "key": "C",
-              "text": "Las resinas nunca se arenan"
+              "text": "Solo A es correcta"
             },
             {
               "key": "D",
-              "text": "Solo ionómero para ambas"
+              "text": "Solo B es correcta"
             },
             {
               "key": "E",
-              "text": "Ningún protocolo usa silano"
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
             }
           ],
-          "answer": "A",
-          "explanation": "HF/silano en grabables; arenado en resinas."
+          "answer": "D",
+          "explanation": "Primero se sella la dentina recién cortada y luego se reconstruye o regulariza con material adhesivo: se obtiene geometría sin sacrificar tejido.",
+          "pages": "699-704, 712"
         },
         {
           "id": "M3-16",
           "type": "mcq",
-          "title": "Modelo flexible (resina indirecta artesanal)",
+          "title": "Elegir por el sustrato adhesivo",
+          "stem": "Para una restauración parcial anterior de poco espesor, sobre esmalte, se prioriza que la cerámica pueda grabarse y generar traba micromecánica. ¿Qué razonamiento es correcto?",
           "options": [
             {
               "key": "A",
-              "text": "Máxima precisión proximal/oclusal y retiro muy difícil"
+              "text": "El zirconio es la primera elección, porque al ser el más resistente se graba con fluorhídrico en menos tiempo."
             },
             {
               "key": "B",
-              "text": "Obtención rápida, sin separador, retiro fácil, pero menor precisión proximal/oclusal"
+              "text": "Ninguna cerámica puede grabarse, de modo que la retención depende exclusivamente de la forma de la preparación."
             },
             {
               "key": "C",
-              "text": "Idéntico al yeso rígido en precisión"
+              "text": "La feldespática se elige porque es la de mayor resistencia mecánica y por eso no necesita adhesión al esmalte."
             },
             {
               "key": "D",
-              "text": "Requiere siempre separador en troquel y restauración"
+              "text": "El disilicato de litio solo admite cementado convencional, ya que el ácido fluorhídrico elimina por completo su fase cristalina y lo debilita."
             },
             {
               "key": "E",
-              "text": "Solo para RPT de zirconio"
+              "text": "Las cerámicas con fase vítrea, como feldespato, leucita o disilicato, responden al grabado; el zirconio requiere otra estrategia."
             }
           ],
-          "answer": "B",
-          "explanation": "Pros/contras del modelo flexible."
+          "answer": "E",
+          "explanation": "Las cerámicas vítreas son grabables y permiten unión micromecánica con silano y resina; el zirconio no se graba de forma convencional y se apoya en arenado y monómeros como el MDP.",
+          "pages": "599-614, 770-800"
         },
         {
           "id": "M3-17",
           "type": "mcq",
-          "title": "Sellado coronario en DET",
+          "title": "Altura que no alcanza",
+          "stem": "En un diente tratado se miden 2 mm de altura de remanente coronario, pero la pared tiene apenas medio milímetro de grosor. ¿Qué conclusión corresponde sobre la férula?",
           "options": [
             {
               "key": "A",
-              "text": "El sellado coronario no influye si el apical está bien"
+              "text": "Es suficiente si se coloca un poste ancho, que compensa por completo la delgadez de la pared remanente."
             },
             {
               "key": "B",
-              "text": "Restauraciones coronarias adecuadas ~90 % libres de infección apical vs. ~44 % con sellado coronal deficiente (dato a 5 años citado)"
+              "text": "Es ideal, porque la férula se define únicamente por la altura y 2 mm representan el valor óptimo descripto."
             },
             {
               "key": "C",
-              "text": "Solo importa el tipo de poste"
+              "text": "No interesa el grosor si la corona es cerámica, ya que la adhesión reemplaza el efecto de abrazo cervical."
             },
             {
               "key": "D",
-              "text": "Hipoclorito aumenta dureza dentinaria 35–50 %"
+              "text": "Mejora al reducir la altura a 1 mm, porque una pared más baja transmite menos fuerzas aunque sea delgada."
             },
             {
               "key": "E",
-              "text": "Gutapercha es el mejor adhesivo"
+              "text": "No es suficiente: además de la altura se requiere grosor, al menos cercano a 1 mm, para abrazar con resistencia."
             }
           ],
-          "answer": "B",
-          "explanation": "Cifras de sellado coronario."
+          "answer": "E",
+          "explanation": "La férula requiere altura (al menos 1 mm, idealmente 2), grosor (al menos 1 mm) y considerar su localización. Cumplir solo una dimensión no garantiza el efecto.",
+          "pages": "830-834"
         },
         {
           "id": "M3-18",
           "type": "mcq",
-          "title": "Algoritmo de muñón (anteriores/premolares)",
+          "title": "Una frontera que frena",
+          "stem": "Al remover una restauración se observa una fisura que viene desde el esmalte y se detiene en la unión con la dentina. ¿Qué fundamento explica el valor de preservar y respetar esa región?",
           "options": [
             {
               "key": "A",
-              "text": "~4 mm → solo resina; 2–4 mm → fibras + resina; 0–2 mm → poste + resina"
+              "text": "Carece de colágeno y de mineral, de modo que actúa como un espacio vacío que interrumpe la carga oclusal."
             },
             {
               "key": "B",
-              "text": "Siempre poste metálico colado"
+              "text": "La región de la unión amelodentinaria tiene propiedades mecánicas que ayudan a frenar la propagación de fisuras."
             },
             {
               "key": "C",
-              "text": "Nunca fibras"
+              "text": "La unión es un enlace químico idéntico al de la resina, por lo que cualquier fisura se repara sola en ese nivel."
             },
             {
               "key": "D",
-              "text": "Corona sin muñón aunque no haya remanente"
+              "text": "Solo detiene fisuras en dientes vitales jóvenes, porque desaparece apenas se realiza el acceso endodóntico."
             },
             {
               "key": "E",
-              "text": "0 mm → solo composite sin anclaje"
+              "text": "Es la zona más rígida del diente, y su rigidez extrema transmite toda la fisura directamente hacia la pulpa."
             }
           ],
-          "answer": "A",
-          "explanation": "Escalera resina / fibras / poste."
+          "answer": "B",
+          "explanation": "La unión amelodentinaria presenta una resistencia citada de alrededor de 48 a 52 MPa y actúa como zona que puede detener la propagación de cracks desde el esmalte.",
+          "pages": "658, 674-675"
         },
         {
           "id": "M3-19",
-          "type": "mcq",
-          "title": "Posteriores DET — anclaje intrarradicular",
-          "options": [
+          "type": "ab",
+          "title": "En el fondo del conducto",
+          "stem": "Se va a fijar un poste de fibra.",
+          "statements": [
             {
               "key": "A",
-              "text": "Todo molar DET lleva perno colado"
+              "text": "La limpieza del poste vuelve irrelevante el tratamiento de las paredes del conducto, ya que la falla suele iniciarse en el poste."
             },
             {
               "key": "B",
-              "text": "Reconexión adhesiva de paredes y recubrimiento cuspídeo suelen dar más refuerzo; el anclaje intrarradicular en general no se justifica salvo muñón sin remanente suficiente"
-            },
+              "text": "Confiar en un cemento que dependa solo de la luz es riesgoso, porque en profundidad la fotoactivación puede ser insuficiente."
+            }
+          ],
+          "options": [
             {
               "key": "C",
-              "text": "Nunca se indica overlay"
+              "text": "Solo A es correcta"
             },
             {
               "key": "D",
-              "text": "La endodoncia elimina el riesgo biomecánico"
+              "text": "Solo B es correcta"
             },
             {
               "key": "E",
-              "text": "El istmo ancho fortalece el diente"
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
             }
           ],
-          "answer": "B",
-          "explanation": "Reconexión + cobertura > perno rutinario."
+          "answer": "D",
+          "explanation": "En el conducto conviene un sistema autopolimerizable o dual, con acondicionamiento acorde. La interfaz crítica suele ser la dentina radicular, no la superficie del poste.",
+          "pages": "843-852, 875"
         },
         {
           "id": "M3-20",
-          "type": "mcq",
-          "title": "Fractura catastrófica vs. reparable",
-          "options": [
+          "type": "ab",
+          "title": "Cómo se rompió",
+          "stem": "Se evalúan dos fracasos en dientes tratados.",
+          "statements": [
             {
               "key": "A",
-              "text": "Catastrófica: apical al tercio cervical radicular; reparable: falla del anclaje o fractura coronaria con nula/mínima invasión del espacio biológico"
+              "text": "Una fractura coronaria que casi no invade el espacio biológico puede considerarse reparable aun cuando se pierda la restauración."
             },
             {
               "key": "B",
-              "text": "Toda fractura de poste es catastrófica"
-            },
-            {
-              "key": "C",
-              "text": "Fractura coronaria siempre catastrófica"
-            },
-            {
-              "key": "D",
-              "text": "No hay fractura reparable tras endodoncia"
-            },
-            {
-              "key": "E",
-              "text": "Solo importa el color del poste"
+              "text": "Toda pieza con poste de fibra falla de modo reparable, porque el material del poste elimina la posibilidad de fractura radicular."
             }
           ],
-          "answer": "A",
-          "explanation": "Criterio catastrófica vs. reparable."
-        },
-        {
-          "id": "M3-21",
-          "type": "mcq",
-          "title": "Preparación para overlay / PIAR (idea)",
-          "stem": "Principios más coherentes:",
           "options": [
             {
-              "key": "A",
-              "text": "Maximizar pérdida de tejido sano y surcos oclusales marcados"
-            },
-            {
-              "key": "B",
-              "text": "Minimizar pérdida de sano, protección dentinaria, preparaciones suaves/redondeadas, espesores uniformes, remanente guía la prep.; evaluar lesión proximal (slot/chamfer, bisel, o preservar reborde)"
-            },
-            {
               "key": "C",
-              "text": "Copones profundos siempre"
+              "text": "Solo A es correcta"
             },
             {
               "key": "D",
-              "text": "Ángulos agudos para “traba mecánica”"
+              "text": "Solo B es correcta"
             },
             {
               "key": "E",
-              "text": "Sin cobertura cuspídea aunque haya crack e istmo ancho"
+              "text": "Ambas son correctas"
+            },
+            {
+              "key": "F",
+              "text": "Ninguna es correcta"
             }
           ],
-          "answer": "B",
-          "explanation": "Principios mínimamente invasivos PIAR/overlay."
-        },
-        {
-          "id": "M3-22",
-          "type": "mcq",
-          "title": "Integración — caso DET posterior",
-          "stem": "Molar DET con rebordes comprometidos, istmo ancho, paredes delgadas y buen sellado apical. Conducta más alineada:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Perno colado + corona metal-cerámica “porque es endodonciado”"
-            },
-            {
-              "key": "B",
-              "text": "Evaluar remanente; IDS/biobase/build-up; cobertura cuspídea (overlay/corona según remanente); anclaje intrarradicular solo si falta remanente para muñón"
-            },
-            {
-              "key": "C",
-              "text": "Composite directo MOD sin cobertura aunque haya cracks"
-            },
-            {
-              "key": "D",
-              "text": "Dejar dentina abierta al provisional semanas"
-            },
-            {
-              "key": "E",
-              "text": "Extraer siempre"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Caso DET: remanente + cobertura; perno solo si hace falta."
+          "answer": "C",
+          "explanation": "La clasificación depende de la localización y extensión de la fractura. Los postes de fibra tienden a patrones más favorables, pero no excluyen una fractura catastrófica.",
+          "pages": "860-866"
         }
       ]
     }

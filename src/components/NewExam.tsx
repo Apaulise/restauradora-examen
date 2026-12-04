@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { BANK, MODELS } from '../data/models'
+import { BANK_SIZE, MODELS } from '../data/models'
 import { DEFAULT_PER_MODULE } from '../lib/exam'
 import { startRandomExam } from '../lib/actions'
 
@@ -11,7 +11,7 @@ export function NewExamPanel() {
         <h3>Nuevo examen desde cero</h3>
         <p className="muted">
           Arma un examen distinto cada vez, priorizando las preguntas que todavía no viste y mezclando
-          preguntas y opciones dentro de cada módulo. Toma del banco total ({BANK.size} preguntas de {MODELS.length}{' '}
+          preguntas y opciones dentro de cada módulo. Toma del banco total ({BANK_SIZE} preguntas de {MODELS.length}{' '}
           {MODELS.length === 1 ? 'modelo' : 'modelos'}). Las preguntas A/B mantienen sus opciones C–F.
         </p>
       </div>

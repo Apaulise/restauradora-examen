@@ -1,4 +1,4 @@
-import { BANK, MODULE_TITLES } from '../data/models'
+import { BANK, MODULE_TITLES, modelLabel } from '../data/models'
 import type { Attempt, Exam } from '../types'
 import { formatDate, resolveExam, resolveItems, scoreAttempt, type ResolvedItem } from './exam'
 import { finishedAttempts, pendingErrors, questionStats } from './stats'
@@ -129,7 +129,7 @@ function errorSections(attempts: Attempt[]) {
             heading: `${i + 1}`,
             given: s.lastGiven,
             solved: true,
-            note: `Fallada ${s.failed} de ${s.seen} ${s.seen === 1 ? 'vez' : 'veces'} · Modelo ${entry.modelId.replace('modelo-', '')} · última: ${formatDate(s.lastAt)}`,
+            note: `Fallada ${s.failed} de ${s.seen} ${s.seen === 1 ? 'vez' : 'veces'} · ${modelLabel(entry.modelId)} · última: ${formatDate(s.lastAt)}`,
           })
         })
         .join('')
@@ -196,7 +196,7 @@ export function downloadHistoryCsv() {
           mod.id,
           i + 1,
           it.q.title,
-          BANK.get(it.qid)!.modelId.replace('modelo-', ''),
+          modelLabel(BANK.get(it.qid)!.modelId),
           given === undefined ? '(sin responder)' : text(given),
           text(it.q.answer),
           given === undefined ? 'Sin responder' : given === it.q.answer ? 'Correcta' : 'Incorrecta',

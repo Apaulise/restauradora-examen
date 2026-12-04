@@ -1,8 +1,6 @@
 import { useState, type ReactNode } from 'react'
 import type { Route } from '../lib/router'
 
-const logo = `${import.meta.env.BASE_URL}logo-uba-odontologia.png`
-
 const NAV: { label: string; href: string; match: Route['name'][] }[] = [
   { label: 'Inicio', href: '#/', match: ['home'] },
   { label: 'Exámenes', href: '#/examenes', match: ['examenes'] },
@@ -15,8 +13,12 @@ export function Header({ route }: { route: Route }) {
   return (
     <header className="site-header">
       <div className="brand-row">
-        <a href="#/" className="brand" aria-label="Facultad de Odontología UBA — inicio">
-          <img src={logo} alt=".UBA Odontología – Facultad de Odontología" />
+        <a href="#/" className="brand">
+          <span className="brand__mark" aria-hidden="true">R</span>
+          <span>
+            <span className="brand__name">Restauradora</span>
+            <span className="brand__sub">Modelos de examen de práctica</span>
+          </span>
         </a>
         <div className="brand-tag" role="note">
           <span className="brand-tag__icon" aria-hidden="true">✎</span>
@@ -64,8 +66,8 @@ export function Footer() {
           garantizan ningún resultado en el examen real.
         </p>
         <p className="site-footer__small">
-          El nombre y el logo de la Facultad de Odontología (UBA) se muestran solo como referencia
-          y pertenecen a sus titulares. Tus intentos se guardan únicamente en este navegador.
+          Tus intentos se guardan únicamente en este navegador. Descargá un respaldo desde Historial
+          si querés conservarlos o pasarlos a otro dispositivo.
         </p>
       </div>
     </footer>

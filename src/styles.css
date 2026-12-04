@@ -47,7 +47,13 @@ p { margin: 0 0 .75rem; }
   display: flex; align-items: center; justify-content: space-between;
   gap: 16px; padding: 0 28px 18px; flex-wrap: wrap;
 }
-.brand img { display: block; height: 62px; width: auto; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--maroon); }
+.brand__mark {
+  display: grid; place-items: center; width: 52px; height: 52px; border-radius: 10px;
+  background: var(--maroon); color: #fff; font-weight: 700; font-size: 1.6rem;
+}
+.brand__name { display: block; font-size: 1.55rem; font-weight: 700; line-height: 1.1; }
+.brand__sub { display: block; font-size: .8rem; color: #555; }
 .brand-tag {
   display: flex; align-items: center; gap: 12px;
   background: var(--navy); color: #fff; border-radius: 10px;
@@ -320,7 +326,8 @@ i.qnav__chip { width: 16px; min-height: 0; height: 16px; display: inline-block; 
 }
 @media (max-width: 640px) {
   .brand-row { padding: 0 16px 14px; }
-  .brand img { height: 48px; }
+  .brand__mark { width: 44px; height: 44px; font-size: 1.35rem; }
+  .brand__name { font-size: 1.3rem; }
   .brand-tag { padding: 8px 12px; width: 100%; }
   .main-nav { margin: 0; }
   .main-nav__toggle { display: block; }

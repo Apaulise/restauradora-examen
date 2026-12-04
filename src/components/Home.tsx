@@ -26,7 +26,7 @@ export function Home() {
         )}
 
         <section className="hero">
-          <p className="eyebrow">Facultad de Odontología · Preclínica</p>
+          <p className="eyebrow">Práctica no oficial · Preclínica</p>
           <h1>Examen de Odontología Restauradora</h1>
           <p className="hero__lead">
             Practicá el examen en tres módulos temáticos, con corrección automática, revisión

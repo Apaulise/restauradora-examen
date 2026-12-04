@@ -1,4 +1,4 @@
-import { BANK, MODELS, MODULE_TITLES, bankByModule, globalQid } from '../data/models'
+import { ALL_MODELS, BANK, MODULE_TITLES, bankByModule, globalQid } from '../data/models'
 import type { Attempt, Exam, ExamModel, Option, Question, Score } from '../types'
 import { getStoredExam } from './storage'
 
@@ -92,7 +92,7 @@ export function buildReviewExam(qids: readonly string[], title: string): Exam {
 }
 
 export function resolveExam(id: string): Exam | undefined {
-  const model = MODELS.find((m) => m.id === id)
+  const model = ALL_MODELS.find((m) => m.id === id)
   if (model) return buildModelExam(model)
   return getStoredExam(id)
 }
