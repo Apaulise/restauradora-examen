@@ -23,7 +23,7 @@ export function Runner({ attemptId }: { attemptId: string }) {
 function RunnerBody({ attempt, exam }: { attempt: Attempt; exam: NonNullable<ReturnType<typeof resolveExam>> }) {
   const mi = attempt.moduleIndex
   const mod = exam.modules[mi]
-  const items = useMemo(() => resolveItems(exam, mi), [exam, mi])
+  const items = useMemo(() => resolveItems(exam, mi, attempt), [exam, mi, attempt.orders]) // eslint-disable-line react-hooks/exhaustive-deps
   const answeredInModule = items.filter((it) => attempt.answers[it.qid] !== undefined).length
   const [intro, setIntro] = useState(answeredInModule === 0 && attempt.qIndex === 0)
   const [confirm, setConfirm] = useState(false)
@@ -77,13 +77,17 @@ function RunnerBody({ attempt, exam }: { attempt: Attempt; exam: NonNullable<Ret
         {stepper}
         <section className="intro">
           <p className="eyebrow">
-            {exam.title} · Módulo {mod.id} de {exam.modules.length}
+            {exam.title} · Módulo {mod.id}
           </p>
           <h1>{mod.title}</h1>
           <p>
-            {items.length} preguntas · necesitás <strong>{mod.passThreshold} aciertos</strong> para
-            aprobar este módulo. Una sola respuesta correcta por pregunta; podés cambiar tus
-            respuestas hasta finalizar el módulo, y después no se puede volver.
+            {items.length} {items.length === 1 ? 'pregunta' : 'preguntas'} ·{' '}
+            {exam.kind === 'review' ? 'meta de repaso: ' : 'necesitás '}
+            <strong>
+              {mod.passThreshold} {mod.passThreshold === 1 ? 'acierto' : 'aciertos'}
+            </strong>
+            {exam.kind === 'review' ? '.' : ' para aprobar este módulo.'} Una sola respuesta correcta por
+            pregunta; podés cambiar tus respuestas hasta finalizar el módulo, y después no se puede volver.
           </p>
           <button className="btn btn--red" onClick={() => setIntro(false)}>
             {answeredInModule > 0 ? 'Continuar módulo' : 'Comenzar módulo'}

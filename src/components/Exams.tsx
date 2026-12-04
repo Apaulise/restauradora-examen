@@ -1,6 +1,7 @@
 import { MODELS } from '../data/models'
 import { buildModelExam, examSize, formatDate } from '../lib/exam'
 import { startAttempt } from '../lib/actions'
+import { downloadPrintableExam } from '../lib/export'
 import { deleteExam, useStored } from '../lib/storage'
 import { NewExamPanel } from './NewExam'
 
@@ -26,22 +27,31 @@ export function Exams() {
                   {count(m.id) === 1 ? 'intento' : 'intentos'}
                 </span>
               </div>
-              <button className="btn btn--sm" onClick={() => startAttempt(exam)}>
-                Rendir
-              </button>
+              <div className="exam-card__actions">
+                <button className="btn btn--sm" onClick={() => startAttempt(exam)}>
+                  Rendir
+                </button>
+                <button className="btn btn--outline btn--sm" onClick={() => downloadPrintableExam(exam, false)}>
+                  Descargar
+                </button>
+                <button className="btn btn--ghost btn--sm" onClick={() => downloadPrintableExam(exam, true)}>
+                  Con clave
+                </button>
+              </div>
             </li>
           )
         })}
       </ul>
       <p className="muted note">
-        Los próximos modelos (2, 3, …) se suman automáticamente al banco y a esta lista.
+        “Descargar” genera una versión para imprimir o resolver en papel. En la web, el orden de las
+        opciones cambia en cada intento para que no se pueda memorizar la letra.
       </p>
 
       <h2 className="section-title">Mis exámenes generados</h2>
       {exams.length === 0 ? (
         <p className="muted">
-          Todavía no generaste ninguno. Cada examen aleatorio queda guardado acá para volver a
-          rendirlo con las mismas preguntas y el mismo orden.
+          Todavía no generaste ninguno. Cada examen aleatorio o repaso queda guardado acá para volver a
+          rendirlo con las mismas preguntas.
         </p>
       ) : (
         <ul className="exam-list">

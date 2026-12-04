@@ -7,6 +7,7 @@ const NAV: { label: string; href: string; match: Route['name'][] }[] = [
   { label: 'Inicio', href: '#/', match: ['home'] },
   { label: 'Exámenes', href: '#/examenes', match: ['examenes'] },
   { label: 'Historial', href: '#/historial', match: ['historial', 'resultado', 'revision'] },
+  { label: 'Mis errores', href: '#/errores', match: ['errores'] },
 ]
 
 export function Header({ route }: { route: Route }) {

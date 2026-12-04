@@ -1,9 +1,10 @@
 import { useState } from 'react'
 import { resolveExam, resolveItems, scoreAttempt } from '../lib/exam'
 import { startAttempt } from '../lib/actions'
+import { downloadAttemptReport } from '../lib/export'
 import { useStored } from '../lib/storage'
 import { NotFound } from './NotFound'
-import { Verdict } from './Shared'
+import { Explanation, Verdict } from './Shared'
 
 type Filter = 'all' | 'wrong' | 'blank' | 'right'
 
@@ -29,13 +30,19 @@ export function Review({ attemptId }: { attemptId: string }) {
           <p className="eyebrow">Revisión · {exam.title}</p>
           <h1 className="page-title">Revisión de respuestas</h1>
           <p>
-            <Verdict passed={score.passed} /> <span className="muted">{score.correct}/{score.total} aciertos</span>
+            <Verdict passed={score.passed} kind={exam.kind} /> <span className="muted">{score.correct}/{score.total} aciertos</span>
           </p>
         </div>
         <div className="review-head__actions">
           <a className="btn btn--outline btn--sm" href={`#/resultado/${attempt.id}`}>
             Ver resultado
           </a>
+          <button className="btn btn--outline btn--sm" onClick={() => downloadAttemptReport(attempt)}>
+            Descargar informe
+          </button>
+          <button className="btn btn--outline btn--sm" onClick={() => downloadAttemptReport(attempt, true)}>
+            Descargar solo errores
+          </button>
           <button className="btn btn--sm" onClick={() => startAttempt(exam)}>
             Rehacer examen
           </button>
@@ -64,7 +71,7 @@ export function Review({ attemptId }: { attemptId: string }) {
       </div>
 
       {exam.modules.map((mod, mi) => {
-        const items = resolveItems(exam, mi)
+        const items = resolveItems(exam, mi, attempt)
         const ms = score.modules[mi]
         const shown = items
           .map((it, i) => ({ it, i }))
@@ -142,10 +149,7 @@ export function Review({ attemptId }: { attemptId: string }) {
                       Respuesta correcta: <strong>{correctOpt?.label}</strong>
                     </span>
                   </p>
-                  <div className="explain">
-                    <strong>Explicación</strong>
-                    <p>{it.q.explanation}</p>
-                  </div>
+                  <Explanation q={it.q} />
                 </article>
               )
             })}

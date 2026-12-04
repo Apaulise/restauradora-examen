@@ -12,6 +12,8 @@ export interface Question {
   options: Option[]
   answer: string
   explanation: string
+  /** Páginas del apunte (PDF) donde se apoya la respuesta */
+  pages?: string
 }
 
 export interface ModuleData {
@@ -43,7 +45,8 @@ export interface ExamModule {
 export interface Exam {
   id: string
   title: string
-  kind: 'model' | 'random'
+  /** 'review' = práctica armada con preguntas falladas (no cuenta como aprobado / no aprobado) */
+  kind: 'model' | 'random' | 'review'
   createdAt: number
   modules: ExamModule[]
 }
@@ -54,6 +57,8 @@ export interface Attempt {
   startedAt: number
   finishedAt?: number
   answers: Record<string, string>
+  /** Orden de las opciones sorteado para este intento (solo opción múltiple) */
+  orders?: Record<string, string[]>
   moduleIndex: number
   qIndex: number
 }

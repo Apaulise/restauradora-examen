@@ -35,7 +35,21 @@ export function buildModelExam(model: ExamModel): Exam {
   }
 }
 
-export function buildRandomExam(perModule: number | 'all'): Exam {
+const randomModuleItems = (qids: string[]) =>
+  qids.map((qid) => ({ qid, order: BANK.get(qid)!.q.options.map((o) => o.key) }))
+
+/** Sortea el orden de las opciones de opción múltiple (las A/B conservan C–F). */
+export function shuffleOrders(exam: Exam): Record<string, string[]> {
+  const orders: Record<string, string[]> = {}
+  for (const m of exam.modules) {
+    for (const it of m.items) {
+      if (BANK.get(it.qid)?.q.type === 'mcq') orders[it.qid] = shuffle(it.order)
+    }
+  }
+  return orders
+}
+
+export function buildRandomExam(perModule: number | 'all', seen: ReadonlySet<string> = new Set()): Exam {
   const now = new Date()
   const stamp = now.toLocaleString('es-AR', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })
   return {
@@ -44,20 +58,37 @@ export function buildRandomExam(perModule: number | 'all'): Exam {
     kind: 'random',
     createdAt: now.getTime(),
     modules: [1, 2, 3].map((id) => {
-      const pool = shuffle(bankByModule(id))
-      const picked = perModule === 'all' ? pool : pool.slice(0, perModule)
+      // primero las preguntas que todavía no se vieron
+      const all = bankByModule(id)
+      const pool = [...shuffle(all.filter((q) => !seen.has(q))), ...shuffle(all.filter((q) => seen.has(q)))]
+      const picked = perModule === 'all' ? shuffle(pool) : shuffle(pool.slice(0, perModule))
       return {
         id,
         title: MODULE_TITLES[id - 1],
         passThreshold: PASS_THRESHOLD,
-        items: picked.map((qid) => {
-          const q = BANK.get(qid)!.q
-          const keys = q.options.map((o) => o.key)
-          return { qid, order: q.type === 'ab' ? keys : shuffle(keys) }
-        }),
+        items: randomModuleItems(picked),
       }
     }),
   }
+}
+
+/** Examen de repaso con preguntas puntuales (hasta 20 por módulo, en el orden recibido). */
+export function buildReviewExam(qids: readonly string[], title: string): Exam {
+  const now = Date.now()
+  const modules = [1, 2, 3].flatMap((id) => {
+    const picked = qids.filter((q) => BANK.get(q)?.moduleId === id).slice(0, DEFAULT_PER_MODULE)
+    if (picked.length === 0) return []
+    return [
+      {
+        id,
+        title: MODULE_TITLES[id - 1],
+        passThreshold: Math.ceil((picked.length * PASS_THRESHOLD) / DEFAULT_PER_MODULE),
+        items: randomModuleItems(shuffle(picked)),
+      },
+    ]
+  })
+  const stamp = new Date(now).toLocaleString('es-AR', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })
+  return { id: `rev-${uid()}`, title: `${title} · ${stamp}`, kind: 'review', createdAt: now, modules }
 }
 
 export function resolveExam(id: string): Exam | undefined {
@@ -74,13 +105,13 @@ export interface ResolvedItem {
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F']
 
-export function resolveItems(exam: Exam, moduleIndex: number): ResolvedItem[] {
+export function resolveItems(exam: Exam, moduleIndex: number, attempt?: Attempt): ResolvedItem[] {
   return exam.modules[moduleIndex].items.flatMap((it) => {
     const entry = BANK.get(it.qid)
     if (!entry) return []
     const q = entry.q
     const byKey = new Map(q.options.map((o) => [o.key, o]))
-    const options = it.order.flatMap((k, i) => {
+    const options = (attempt?.orders?.[it.qid] ?? it.order).flatMap((k, i) => {
       const o = byKey.get(k)
       if (!o) return []
       return [{ ...o, label: q.type === 'ab' ? o.key : LETTERS[i] }]
@@ -93,7 +124,7 @@ export const examSize = (exam: Exam) => exam.modules.reduce((a, m) => a + m.item
 
 export function scoreAttempt(exam: Exam, attempt: Attempt): Score {
   const modules = exam.modules.map((m, idx) => {
-    const items = resolveItems(exam, idx)
+    const items = resolveItems(exam, idx, attempt)
     const correct = items.filter((it) => attempt.answers[it.qid] === it.q.answer).length
     const answered = items.filter((it) => attempt.answers[it.qid] !== undefined).length
     return {

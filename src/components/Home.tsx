@@ -88,7 +88,7 @@ export function Home() {
                     <a href={`#/resultado/${a.id}`}>{exam?.title ?? 'Examen no disponible'}</a>
                     {score && (
                       <span className="news__meta">
-                        <Verdict passed={score.passed} /> {score.correct}/{score.total}
+                        <Verdict passed={score.passed} kind={exam?.kind} /> {score.correct}/{score.total}
                       </span>
                     )}
                   </div>

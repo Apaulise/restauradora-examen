@@ -1,10 +1,22 @@
 import { useEffect, useRef, type ReactNode } from 'react'
-import type { Attempt, Exam, Score } from '../types'
+import type { Attempt, Exam, Question, Score } from '../types'
 import { formatDate, resolveExam, scoreAttempt } from '../lib/exam'
 import { deleteAttempt } from '../lib/storage'
 import { startAttempt } from '../lib/actions'
+import { downloadAttemptReport } from '../lib/export'
 
-export function Verdict({ passed }: { passed: boolean }) {
+export function Explanation({ q }: { q: Question }) {
+  return (
+    <div className="explain">
+      <strong>Explicación</strong>
+      <p>{q.explanation}</p>
+      {q.pages && <p className="explain__src">Para releer: apunte, págs. {q.pages}</p>}
+    </div>
+  )
+}
+
+export function Verdict({ passed, kind }: { passed: boolean; kind?: Exam['kind'] }) {
+  if (kind === 'review') return <span className="badge badge--review">REPASO</span>
   return (
     <span className={`badge ${passed ? 'badge--ok' : 'badge--bad'}`}>
       {passed ? 'APROBADO' : 'NO APROBADO'}
@@ -89,7 +101,7 @@ export function AttemptRow({ attempt }: { attempt: Attempt }) {
         </span>
         {score && (
           <div className="attempt__score">
-            <Verdict passed={score.passed} />
+            <Verdict passed={score.passed} kind={exam.kind} />
             <ScorePills score={score} />
             <span className="muted">
               {score.correct}/{score.total} en total
@@ -108,6 +120,9 @@ export function AttemptRow({ attempt }: { attempt: Attempt }) {
             </a>
             <button className="btn btn--outline btn--sm" onClick={() => startAttempt(exam)}>
               Rehacer
+            </button>
+            <button className="btn btn--outline btn--sm" onClick={() => downloadAttemptReport(attempt)}>
+              Descargar
             </button>
           </>
         ) : (

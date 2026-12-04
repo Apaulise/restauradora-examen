@@ -341,3 +341,11 @@ i.qnav__chip { width: 16px; min-height: 0; height: 16px; display: inline-block; 
   .site-footer__inner { padding: 18px 16px; }
   .attempt__actions .btn, .exam-card__actions .btn { flex: 1 1 auto; }
 }
+
+/* Descargas y repaso de errores */
+.downloads { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.downloads__msg { width: 100%; margin: 4px 0 0; font-weight: 500; }
+.badge--review { background: var(--navy); color: #fff; }
+.explain__src { margin: 6px 0 0; font-size: .82rem; color: var(--muted); }
+.errcard summary { cursor: pointer; display: flex; flex-direction: column; gap: 4px; }
+.errcard[open] summary { margin-bottom: 12px; }

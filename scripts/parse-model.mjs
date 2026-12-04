@@ -41,8 +41,11 @@ for (const line of lines) {
     continue;
   }
   if (section === 'key') {
-    const row = line.match(/^\|\s*(M\d-\d{2})\s*\|\s*\*\*([A-F])\*\*\s*\|\s*(.+?)\s*\|$/);
-    if (row) answerKey[row[1]] = { answer: row[2], explanation: clean(row[3]) };
+    // La 4ta columna (páginas del apunte) es opcional.
+    const row =
+      line.match(/^\|\s*(M\d-\d{2})\s*\|\s*\*\*([A-F])\*\*\s*\|\s*([^|]+?)\s*\|\s*(\d[\d\s,\-–]*?)\s*\|$/) ??
+      line.match(/^\|\s*(M\d-\d{2})\s*\|\s*\*\*([A-F])\*\*\s*\|\s*(.+?)\s*\|$/);
+    if (row) answerKey[row[1]] = { answer: row[2], explanation: clean(row[3]), pages: row[4] };
     continue;
   }
   const q = line.match(/^### (M(\d)-(\d{2}))\.\s*(\(A\/B\)\s*)?(.+)$/);
@@ -100,6 +103,7 @@ const modules = [1, 2, 3].map((n) => ({
         options: x.options,
         answer: k.answer,
         explanation: k.explanation,
+        pages: k.pages,
       };
       return out;
     }),

@@ -4,6 +4,7 @@ export type Route =
   | { name: 'home' }
   | { name: 'examenes' }
   | { name: 'historial' }
+  | { name: 'errores' }
   | { name: 'examen'; id: string }
   | { name: 'resultado'; id: string }
   | { name: 'revision'; id: string }
@@ -15,6 +16,8 @@ function parse(hash: string): Route {
       return { name: 'examenes' }
     case 'historial':
       return { name: 'historial' }
+    case 'errores':
+      return { name: 'errores' }
     case 'examen':
     case 'resultado':
     case 'revision':

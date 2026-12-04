@@ -10,8 +10,8 @@ export function NewExamPanel() {
       <div>
         <h3>Nuevo examen desde cero</h3>
         <p className="muted">
-          Arma un examen distinto cada vez: mezcla el orden de las preguntas y de las opciones dentro
-          de cada módulo, tomando del banco total ({BANK.size} preguntas de {MODELS.length}{' '}
+          Arma un examen distinto cada vez, priorizando las preguntas que todavía no viste y mezclando
+          preguntas y opciones dentro de cada módulo. Toma del banco total ({BANK.size} preguntas de {MODELS.length}{' '}
           {MODELS.length === 1 ? 'modelo' : 'modelos'}). Las preguntas A/B mantienen sus opciones C–F.
         </p>
       </div>

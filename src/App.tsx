@@ -1,3 +1,4 @@
+import { Errors } from './components/Errors'
 import { Exams } from './components/Exams'
 import { History } from './components/History'
 import { Home } from './components/Home'
@@ -16,6 +17,7 @@ export default function App() {
         {route.name === 'home' && <Home />}
         {route.name === 'examenes' && <Exams />}
         {route.name === 'historial' && <History />}
+        {route.name === 'errores' && <Errors />}
         {route.name === 'examen' && <Runner key={route.id} attemptId={route.id} />}
         {route.name === 'resultado' && <Result attemptId={route.id} />}
         {route.name === 'revision' && <Review attemptId={route.id} />}
